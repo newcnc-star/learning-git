@@ -5,6 +5,7 @@ date: 2026-12-31
 source_url: https://github.com/Tencent/BrowserSkill
 source_layer: 多个一手 GitHub README 逐字核实（4/5 已逐字读透）
 origin: feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c6752dd28a0c4e65057ac24d58
+asset_class: reusable
 status: VERIFIED_WITH_CORRECTION
 key_finding: 五个 skill 的「装的顺序比名单更重要」方向对，但四个一手 README 核实出卡片没说的硬门槛：archify 需 Node/联网且画图慢、PPT-Design-Skill 正式交付必须自己过 PNG 视觉检查且 LibreOffice 依赖自理、BrowserSkill 需装本地 daemon+浏览器扩展且工作区在独立 Agent Window、MemOS 跨会话记忆有本地/云两版且 2.0 依赖外部模型；vox-director 未定位到一手源，标 UNVERIFIED
 tags: [DeepSeek-Harness, Agent-Skills, BrowserSkill, MemOS, archify]
