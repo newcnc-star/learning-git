@@ -11,7 +11,8 @@ import re
 REPO = "newcnc-star/learning-git"
 BASE = "https://raw.githubusercontent.com/%s/main/" % REPO
 ROOT = pathlib.Path(__file__).resolve().parent
-FIELDS = ["id", "title", "date", "source_url", "source_layer", "origin", "status", "key_finding"]
+FIELDS = ["id", "title", "date", "source_url", "source_layer", "origin", "asset_class", "status", "key_finding"]
+GITHUB_REPO = re.compile(r"https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 
 
 def main():
@@ -30,6 +31,7 @@ def main():
         rel = p.relative_to(ROOT).as_posix()
         e = {k: fm.get(k, "") for k in FIELDS}
         e["tags"] = tags
+        e["repos"] = sorted(set(GITHUB_REPO.findall(text)))
         e["report_path"] = rel
         e["raw_url"] = BASE + rel
         entries.append(e)
