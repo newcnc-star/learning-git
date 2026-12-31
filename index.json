@@ -5,6 +5,31 @@
   "protocol": "README.md",
   "entries": [
     {
+      "id": "2026-12-31-alma",
+      "title": "Alma 一夜爆火的 AI agent harness 与 herdr GUI 客户端",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/yetone/alma",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd0e042b0a4b2c6517cd4ea949",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "yetone/alma 8433 星、MIT、2026-12-24 创建（与卡片「一夜 2600 星」时间吻合）、跨 macOS/Windows/Linux/iPhone/Android 的 AI agent harness + herdr GUI 客户端、自带 agent 与多模型/skills/MCP/内置浏览器/本地记忆属实；但卡片「OpenClaw 和 Hermes 可以下岗」是网友观点非一手事实，且「6 个特点」在视频卡正文无逐字可核；硬边界——① 自带 agent 依赖外部模型 provider（自带凭据/API key），非免模型；② 本地编译需 Go + Node.js 22+ + pnpm 10；③ 与 Paseo 定位相似（多 agent + 移动端 GUI），但 Alma 是 herdr 官方客户端 + 自带记忆，Paseo 是独立编排器，二者是否替代须按实测判断",
+      "tags": [
+        "Agent Harness",
+        "Alma",
+        "herdr",
+        "多agent",
+        "GUI",
+        "MCP",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/yetone/alma"
+      ],
+      "report_path": "reports/2026-12-31-alma.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-alma.md"
+    },
+    {
       "id": "2026-12-31-bitnet-1bit",
       "title": "微软 bitnet.cpp：MIT 开源 1-bit 推理框架，x86 最高 6.17×、能耗降 82.2%、单 CPU 跑 100B",
       "date": "2026-12-31",
@@ -53,6 +78,30 @@
       ],
       "report_path": "reports/2026-12-31-dsh-five-skills.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-dsh-five-skills.md"
+    },
+    {
+      "id": "2026-12-31-dsh-image-gen",
+      "title": "dsh-image-gen 从画图扩到视频，DeepSeek Harness 视觉创作插件",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/shanliuling/dsh-image-gen",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 元数据与 releases 核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfdf6ed4ca0ddbbde8eb5217d8",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "shanliuling/dsh-image-gen 21851→2256 星(实测2256,卡片2193属实时浮动)、Apache-2.0、订阅免 Key 生图、内置 ComfyUI、AI 编排镜头导出 MP4、月下载 11 万属卡片自述；但「0.14.1 首尾帧」版本已过时(releases 至 v0.16.1，0.14.1 不在最近列表)，且卡片隐去三条硬边界——① 免 Key 是登录已有 ChatGPT/Grok/Google 订阅，非免费白嫖，生图/视频算力仍由订阅或自带 API Key 承担；② 「任意中转自动适配」靠 Agent 读公开文档，密钥不出本机但需勾选 Diff 确认；③ 与存量 dsh-five-skills 属不同插件(存量覆盖 archify/MemOS/BrowserSkill/PPT-Design-Skill)，不重复；视频首尾帧/分镜续接细节 README 未逐字列，须看 releases 逐条核对",
+      "tags": [
+        "DeepSeek Harness",
+        "dsh-image-gen",
+        "生图",
+        "图生视频",
+        "ComfyUI",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/shanliuling/dsh-image-gen"
+      ],
+      "report_path": "reports/2026-12-31-dsh-image-gen.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-dsh-image-gen.md"
     },
     {
       "id": "2026-12-31-gbrain",
