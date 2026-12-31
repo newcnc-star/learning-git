@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Programmatic gate for the cross-agent handoff repo.
+
+Aligned with Anthropic 'Building effective agents' (programmatic gate on
+intermediate steps) and the three-gate criterion G2: machine must block
+negative cases, not rely on a human checklist.
+
+Usage: python3 verify.py            # verify all reports + index.json
+       python3 verify.py <file.md>  # verify a single candidate report
+Exit 0 = all pass, exit 1 = gate blocked (lists reasons).
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent
+REQUIRED = ["id", "title", "date", "source_url", "source_layer", "status", "key_finding", "tags"]
+VALID_STATUS = {"VERIFIED", "VERIFIED_WITH_CORRECTION", "UNVERIFIED"}
+TRI_STATES = ["KNOWN", "ADAPTED", "SELF-DESIGNED", "UNVERIFIED"]
+
+
+def parse_frontmatter(text):
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        return None, {}
+    fm = {}
+    for line in m.group(1).splitlines():
+        if ":" in line:
+            k, v = line.split(":", 1)
+            fm[k.strip()] = v.strip()
+    return m, fm
+
+
+def check_report(p):
+    errs = []
+    text = p.read_text(encoding="utf-8")
+    m, fm = parse_frontmatter(text)
+    if m is None:
+        return ["no YAML frontmatter"]
+    missing = [k for k in REQUIRED if not fm.get(k)]
+    if missing:
+        errs.append("missing frontmatter fields: " + ", ".join(missing))
+    if fm.get("status") and fm["status"] not in VALID_STATUS:
+        errs.append("invalid status: %s" % fm["status"])
+    body = text[m.end():]
+    urls = re.findall(r"https?://[^\s)\]>\"'，。；]+", body)
+    if len(urls) < 1:
+        errs.append("no source URL in body")
+    if "源清单" not in body and "源" not in body:
+        errs.append("no source-list section")
+    states = [s for s in TRI_STATES if s in body]
+    if len(states) < 2:
+        errs.append("fewer than 2 three-state conclusions (KNOWN/ADAPTED/SELF-DESIGNED/UNVERIFIED)")
+    if fm.get("source_url") and not fm["source_url"].startswith("http"):
+        errs.append("source_url is not http(s)")
+    if fm.get("date") and not re.match(r"^\d{4}-\d{2}-\d{2}$", fm["date"]):
+        errs.append("date not YYYY-MM-DD")
+    return errs
+
+
+def check_index():
+    idx_path = ROOT / "index.json"
+    if not idx_path.exists():
+        return ["index.json missing"]
+    try:
+        data = json.loads(idx_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        return ["index.json invalid JSON: %s" % e]
+    errs = []
+    entries = data.get("entries", [])
+    reports = sorted((ROOT / "reports").glob("*.md"))
+    if len(entries) != len(reports):
+        errs.append("index entries %d != reports %d (run rebuild_index.py)" % (len(entries), len(reports)))
+    paths = {e.get("report_path") for e in entries}
+    for e in entries:
+        rp = e.get("report_path", "")
+        if rp not in paths or not (ROOT / rp).exists():
+            errs.append("index points to missing report: %s" % rp)
+        if not e.get("raw_url", "").startswith("https://raw.githubusercontent.com/"):
+            errs.append("bad raw_url for %s" % rp)
+        if e.get("status") not in VALID_STATUS:
+            errs.append("bad status in index for %s" % rp)
+    for r in reports:
+        if r.relative_to(ROOT).as_posix() not in paths:
+            errs.append("report not in index: %s" % r.name)
+    return errs
+
+
+def main():
+    errs = []
+    if len(sys.argv) > 1:
+        target = pathlib.Path(sys.argv[1])
+        files = [target] if target.is_file() else list(target.glob("*.md"))
+    else:
+        files = sorted((ROOT / "reports").glob("*.md"))
+        errs += ["gate: no reports found"] if not files else []
+        errs += check_index()
+    for p in files:
+        e = check_report(p)
+        tag = "PASS" if not e else "BLOCK"
+        print("[%s] %s" % (tag, p.name))
+        for line in e:
+            print("    - " + line)
+        errs += ["%s: %s" % (p.name, line) for line in e]
+    if errs:
+        print("GATE BLOCKED: %d issue(s)" % len(errs))
+        return 1
+    print("GATE PASSED: %d report(s) + index" % len(files))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

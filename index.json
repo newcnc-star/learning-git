@@ -10,6 +10,7 @@
       "date": "2026-12-31",
       "source_url": "https://www.toutiao.com/article/7725006141985423922/",
       "source_layer": "一手文章全文 + 三个一手 GitHub 源逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62a653b4a0c2a5b398aa87add",
       "status": "VERIFIED_WITH_CORRECTION",
       "key_finding": "文中「单段10秒硬上限」已过时；Muse Video 2 单条最长30秒，须在提示词写明时长，否则默认10秒并压缩节拍",
       "tags": [

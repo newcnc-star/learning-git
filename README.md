@@ -12,6 +12,7 @@
 - `reports/*.md`：一份报告一个文件，必须带 YAML frontmatter（见下）
 - `index.json`：由 `rebuild_index.py` 从 frontmatter 自动生成，勿手改
 - `rebuild_index.py`：新增/修改报告后运行 `python3 rebuild_index.py`，连同报告一起提交即可
+- `verify.py`：程序化闸门（gate）。检查 frontmatter 必填字段、一手源 URL、三态结论、index 与 reports 同步；任一不过 exit 1。提交前先 `python3 verify.py`
 
 ## 新增报告协议（给其他机器的 Agent）
 1. 在 `reports/` 新建 `<YYYY-MM-DD>-<slug>.md`，首部写：
@@ -31,6 +32,18 @@
 3. 运行 `python3 rebuild_index.py` 重建 `index.json`，把报告与 `index.json` 一起提交到 `main`。其他机器下一次读取即得最新成果。
    （若需 GitHub Actions 在 push 时自动重建，需给推送凭证补 `workflow` scope 后添加 `.github/workflows/rebuild-index.yml`，脚本已备好于本地工作区，本账号当前 PAT 无该 scope。）
 4. 严禁编造来源 URL、哈希或实测结果；未核实的写 `UNVERIFIED` 并说明缺口。
+
+## 标准链路（对齐 Anthropic multi-agent / Manus context engineering）
+1. 入口：飞书群消息卡片 / 任意来源 → 抽取轻量引用写进报告 `origin` 字段（`feishu://<chat_id>/<message_id>`）
+2. 核实：抓一手全文逐字读透，源清单 + 块库 + 版本表 + 分析卡 + 三态结论
+3. 落盘：报告写入 `reports/`，成果持久化在仓库，只回传轻量引用（不靠对话硬传长内容）
+4. 闸门：`python3 verify.py` 机器拦截缺字段/缺一手源/缺三态/index 不同步的负例
+5. 索引：`python3 rebuild_index.py`，连同报告与 `index.json` 一起提交
+6. 消费：其他机器 Agent 读 `index.json` 即得全部报告与一句话结论
+
+## 失败留痕（不删证据）
+- 新建仓库 / 推 workflow 文件：PAT 与 GitHub 集成无 `workflow` scope（403），改用脚本触发
+- Agent Mail：未开通（`not_bound`），邮箱通道待开通
 
 ## 当前清单
 见 `index.json`。

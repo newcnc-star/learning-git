@@ -11,7 +11,7 @@ import re
 REPO = "newcnc-star/learning-git"
 BASE = "https://raw.githubusercontent.com/%s/main/" % REPO
 ROOT = pathlib.Path(__file__).resolve().parent
-FIELDS = ["id", "title", "date", "source_url", "source_layer", "status", "key_finding"]
+FIELDS = ["id", "title", "date", "source_url", "source_layer", "origin", "status", "key_finding"]
 
 
 def main():

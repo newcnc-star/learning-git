@@ -4,6 +4,7 @@ title: 给你的 Muse 装上这 3 个视频创作神器，豆包和workbuddy也�
 date: 2026-12-31
 source_url: https://www.toutiao.com/article/7725006141985423922/
 source_layer: 一手文章全文 + 三个一手 GitHub 源逐字核实
+origin: feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62a653b4a0c2a5b398aa87add
 status: VERIFIED_WITH_CORRECTION
 key_finding: 文中「单段10秒硬上限」已过时；Muse Video 2 单条最长30秒，须在提示词写明时长，否则默认10秒并压缩节拍
 tags: [AI视频, Agent-Skills, Muse-Video, Remotion, 去AI味]
@@ -13,6 +14,7 @@ tags: [AI视频, Agent-Skills, Muse-Video, Remotion, 去AI味]
 
 ## 0. 元信息
 - 核实日期：2026-12-31（GMT+8）
+- 任务入口（飞书轻量引用）：2026-12-31 04:50 老大在飞书群「山东瑞吉建筑装饰设计有限公司」(`oc_751e8b3cda8845eb6b4d948f110975f6`) 转发的文章卡片，message_id `om_x100b7c62a653b4a0c2a5b398aa87add`
 - 文章来源：今日头条，2026-12-30 16:24，作者「看遍大好河山」
 - 抓取方式：全文逐字提取 + 三个项目 GitHub README / SKILL.md / references 全文核实
 - 快照哈希：未做本地哈希存档（不编造）；所有 URL 均为可复算的一手源，见第 1 节
