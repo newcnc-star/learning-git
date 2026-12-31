@@ -5,6 +5,24 @@
   "protocol": "README.md",
   "entries": [
     {
+      "id": "2026-12-31-lightrag",
+      "title": "GitHub优秀开源项目LightRAG：查资料不用翻全库",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/HKUDS/LightRAG",
+      "source_layer": "一手项目 README + 一手 arXiv 论文逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62ec453ca0c10a431c4109259",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "卡片的图谱+问答机制属实，但团队名「数据智能实验室」应为「数据科学实验室(HKUDS)」，且遗漏成本关键项：每个文本块一次 LLM 实体关系抽取，对模型能力与成本要求显著高于传统 RAG",
+      "tags": [
+        "RAG",
+        "知识图谱",
+        "开源",
+        "LightRAG"
+      ],
+      "report_path": "reports/2026-12-31-lightrag.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-lightrag.md"
+    },
+    {
       "id": "2026-12-31-toutiao-muse-video",
       "title": "给你的 Muse 装上这 3 个视频创作神器，豆包和workbuddy也适用",
       "date": "2026-12-31",

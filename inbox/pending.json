@@ -1,0 +1,178 @@
+{
+  "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+  "already_in_index": 1,
+  "pending_count": 19,
+  "pending": [
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62ec453ca0c10a431c4109259",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c62ec453ca0c10a431c4109259",
+      "create_time": "2026-12-31 04:31",
+      "title": "GitHub优秀开源项目LightRAG：查资料不用翻全库",
+      "snippet": "LightRAG 是一个开源的知识库问答工具，香港大学数据智能实验室团队做的。说人话：你把公司手册、合同、论文这些文档喂给它，它先把文档里的人、公司、产品和它们之间的关系整理成一张网，之后你提问，它顺着这张网找相关内容，再让大模型组织成答案。给谁用？",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=157"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c677a79d8a0df3ce8abdd5d8ab",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c677a79d8a0df3ce8abdd5d8ab",
+      "create_time": "2026-12-31 00:37",
+      "title": "沃伦·巴菲特：若我一无所有重新开始，这就是我的具体计划！",
+      "snippet": "@进取风筝aIu 发布的视频\n6459人播放\n🖼️ @进取风筝aIu 发布的视频\n6459人播放(img_key:img_v3_0218t_26774b1d-66e5-422b-9179-5624ab11d1eg)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=156"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c675171a4b0dc350c4ca259ebf",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c675171a4b0dc350c4ca259ebf",
+      "create_time": "2026-12-31 00:31",
+      "title": "挂个插件，DeepSeek V4.1 Flash反杀Opus卧槽，这数据有点离谱了。DeepSeek V4.1 Flash 装上一个叫 PathGuided 的插件，在 28 个真实世界的编码任务上跑了测试，每个任务跑 3 次。原版通过率只有 77.4%，装上插件之后直接飙到 97.6%。对比对象是 Opus 5.5 的默认配置。绷不住了🤣 一个 Flash 级别的小模型，靠外挂插件反超旗舰？这要是真能复现，那“模型能力”和“工具能力”的边界就彻底糊了。但我",
+      "snippet": "@糖醋小笼包 发布的微头条\n4931人阅读\n🖼️ @糖醋小笼包 发布的微头条\n4931人阅读(img_key:img_v3_0218t_bc9cf228-e4c4-4429-8593-be8a9cb6aaag)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=155"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c6752dd28a0c4e65057ac24d58",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c6752dd28a0c4e65057ac24d58",
+      "create_time": "2026-12-31 00:30",
+      "title": "第一次用DSH先装这五个skill 第一次用DeepSeek Harness，先别急着装插件，Skill才是教它怎么干活的。archify画能点的架构图、MemOS跨会话记住你、PPT-Design-Skill出能编辑的PPTX、BrowserSkill直接用你已登录的浏览器、vox-director一句话出拼贴讲解视频。装的顺序比名单更重要。#DeepSeek #vibecoding #AI编程 #Skill #github项目",
+      "snippet": "@表达练习 发布的视频\n26792人播放\n🖼️ @表达练习 发布的视频\n26792人播放(img_key:img_v3_0218t_5b88fb19-3046-475a-8035-f74bf46e4aag)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=154"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7db11e84bcc290b691c2790ec",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7db11e84bcc290b691c2790ec",
+      "create_time": "2026-12-30 14:09",
+      "title": "iPad隐藏神技曝光！你绝对想不到！",
+      "snippet": "@大知闲闲 发布的视频\n582人播放\n🖼️ @大知闲闲 发布的视频\n582人播放(img_key:img_v3_0218s_2694b646-5692-45af-add3-7b4e925bf1eg)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=153"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d3b0110a4c104893ab48fd7a",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7d3b0110a4c104893ab48fd7a",
+      "create_time": "2026-12-30 13:32",
+      "title": "AI 一年顶三年！大佬预判：未来两年，普通人的差距不是会不会用 AI",
+      "snippet": "朋友们，我是小脉。最近外网传疯了一篇长文，是硅谷顶级投资人写的，连马斯克、李飞飞都亲自转发推荐，说这是未来几年最关键的预判。",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=152"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d278ac4a0c2c64dd60606833",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7d278ac4a0c2c64dd60606833",
+      "create_time": "2026-12-30 13:28",
+      "title": "微软 CEO 年终长文：给活在当下的人，一个 AI 黄金时代",
+      "snippet": "2026年最后一个周日，微软CEO Satya Nadella发了一篇不太像科技巨头掌门的年终长文《A Golden Age for the Living》，发在X上不到18小时浏览量就过了180万。",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=151"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d0d3c6ca0deaa8369bc1254e",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7d0d3c6ca0deaa8369bc1254e",
+      "create_time": "2026-12-30 13:18",
+      "title": "重度使用体验：不同大模型代表的mbti #mbti #大模型 #codex #克劳德 #gemini",
+      "snippet": "@家电维修研究院 发布的视频\n78494人播放\n🖼️ @家电维修研究院 发布的视频\n78494人播放(img_key:img_v3_0218s_4c195d67-2b1f-4ae8-bbe9-32ab7b63c56g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=150"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d688704a4c42d7ec84bd6810",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7d688704a4c42d7ec84bd6810",
+      "create_time": "2026-12-30 13:11",
+      "title": "FDE前沿部署工程师教学 第5集 七步流程",
+      "snippet": "@嗡阿吽 发布的视频\n127人播放\n🖼️ @嗡阿吽 发布的视频\n127人播放(img_key:img_v3_0218s_68bf7ac7-717e-43db-8aeb-17fff722b56g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=149"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7ca1a5dca0ddaa777fac5ac75",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7ca1a5dca0ddaa777fac5ac75",
+      "create_time": "2026-12-30 12:56",
+      "title": "10招拿下任何人，看懂人性，沟通不吃亏 不是圆滑，是懂人性。 这1个沟通心法，帮你搞定客户、同事、家人。学会少走很多弯路。 #人性智慧 #沟通技巧 #高情商 #职场干货",
+      "snippet": "@爱 发布的视频\n42030人播放\n🖼️ @爱 发布的视频\n42030人播放(img_key:img_v3_0218s_d9e57f25-235b-4991-8d0d-acec3cfcefdg)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=148"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c97bc4938dea8abba0b67bc0",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7c97bc4938dea8abba0b67bc0",
+      "create_time": "2026-12-30 12:50",
+      "title": "把这12个开源仓库串起来，一个人就能拍出电影级短片",
+      "snippet": "以前如果你想拍一部像模像样的三分半钟科幻短片，打开预算表大概就得先叹一口气。搭实景要找场地、请美术、买道具；拍真实街道得办报备、看天吃饭；找演员要试镜排期，录动作得租一套动辄几十万的光学动捕棚；拍完还有漫长的灯光修正、拟音师在沙盘上踩脚步声、剪辑师在时间轴里一帧帧磨转场。",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=147"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c99cf10a0c29182be35e8f90",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7c99cf10a0c29182be35e8f90",
+      "create_time": "2026-12-30 12:49",
+      "title": "Windows7回来了，底层是Linux，免费系统让老电脑重获新生",
+      "snippet": "@桃子观事 发布的视频\n5723人播放\n🖼️ @桃子观事 发布的视频\n5723人播放(img_key:img_v3_0218s_f287814c-3f13-4d6e-bf3a-114e5ad7325g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=146"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c8f68f0a8dff0a34d0588db4",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7c8f68f0a8dff0a34d0588db4",
+      "create_time": "2026-12-30 12:44",
+      "title": "2026年12月25日，硅谷投资人纳瓦尔发了条推文，爆了。全文没几行字，标题是个自造词：The Appocalypse。把App和大毁灭（Apocalypse）拼在一起，意思很直白——属于App的末日要来了。他在推文里给出四个很激进的预判。第一，工具软件、信息聚合平台和实用程序全军覆没，比如Photoshop和比价网站Kayak。第二，电商、银行和大部分SaaS软件，会变成利润空间被大幅压缩的API。第三，游戏、社交媒体、即时通讯和交易市场这类多人体验能活下来。第四，操作系统彻底隐形。听着有点吓人，但顺着商业逻辑往深了想，",
+      "snippet": "@浅黑科技 发布的微头条\n139271人阅读\n🖼️ @浅黑科技 发布的微头条\n139271人阅读(img_key:img_v3_0218s_718d4a25-916a-4332-a2b9-0b445d01c1ag)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=145"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7cffde2ca0dda53b594713c94",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7cffde2ca0dda53b594713c94",
+      "create_time": "2026-12-30 12:39",
+      "title": "AI + 宠物会是下一个风口？几个可落地方向AI 和宠物结合热度持续上涨，适合轻成本创业和自媒体转型。 不用养宠物、不用露脸，可以做拟人短剧、AI 素材、虚拟宠物 IP，还能搭配宠物用品带货。 内容好批量更新，变现路径清晰，新手入局门槛低。 #AI宠物##AI萌宠##AI宠物赛道##宠物经济##创业新赛道##AI副业##内容创业##自媒体转型##虚拟宠物##宠物赛道玩法#",
+      "snippet": "@宠知小课堂 发布的微头条\n25人阅读\n🖼️ @宠知小课堂 发布的微头条\n25人阅读(img_key:img_v3_0218s_c398c73d-9a08-4764-86c3-ce8959d6b63g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=144"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7ce09524a0dd852430df0e77d",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7ce09524a0dd852430df0e77d",
+      "create_time": "2026-12-30 12:39",
+      "title": "小红书工作流搭建攻略！B站独家教程，快速上手实战技巧！",
+      "snippet": "@平安是福 发布的视频\n1262人播放\n🖼️ @平安是福 发布的视频\n1262人播放(img_key:img_v3_0218s_d00fa980-9548-4aa1-9ce2-f459b66f73ag)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=143"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7cc256f0acdff8258d55b9041",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7cc256f0acdff8258d55b9041",
+      "create_time": "2026-12-30 12:30",
+      "title": "小米平板黑苹果 原生！这次可不能涨价吧？",
+      "snippet": "@青山觅幽境 发布的视频\n10575人播放\n🖼️ @青山觅幽境 发布的视频\n10575人播放(img_key:img_v3_0218s_07647f6e-0101-4843-9e4f-8923b34cc98g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=142"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7ccbd400a4dd93c52848dafb0",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7ccbd400a4dd93c52848dafb0",
+      "create_time": "2026-12-30 12:28",
+      "title": "别把旧 iPad 扔了！用AI把 iPad mini 2 改造成一块私人工作看板",
+      "snippet": "本内容来源于@什么值得买APP，观点仅代表作者本人 ｜作者：滴答猫家里有一台闲置多年的 iPad mini 2，你会怎么处理？这台设备发布于 2013 年，最高只能运行 iOS 12.5.7。现在打开 App Store，很多应用已经无法安装；浏览网页，也经常遇到兼容性问题。",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=141"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73bf9e58b4c180951609d35c1",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c73bf9e58b4c180951609d35c1",
+      "create_time": "2026-12-30 11:48",
+      "title": "推荐5个新手必装的deepseek harness插件 #AI #deepseek #AI工具推荐 #工具内容",
+      "snippet": "@人工智能纠错 发布的视频\n325804人播放\n🖼️ @人工智能纠错 发布的视频\n325804人播放(img_key:img_v3_0218s_e4ffd7ad-89f5-4387-9891-f0b83f07202g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=140"
+    },
+    {
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7392a1c0a4c46ca6ce9cba529",
+      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
+      "message_id": "om_x100b7c7392a1c0a4c46ca6ce9cba529",
+      "create_time": "2026-12-30 11:43",
+      "title": "企业Agent落地实操方法：让Agent进公司干好活 这条视频一次讲透企业Agent落地的完整架构，企业AI转型实操干货。企业AI落地为什么接了ERP、CRM和企业知识库还是不好用？核心缺的是一套完整的企业语义层企业AI落地完整方案。知识库是给人看的，企业语义层才是给AI智能体干活用的。前置做好过程数据留痕，搭齐语义层3大模块：未建模数据指代对齐 、动态非标流程与SOP沉淀、用Golden Set",
+      "snippet": "@战争雷霆手游前线 发布的视频\n8581人播放\n🖼️ @战争雷霆手游前线 发布的视频\n8581人播放(img_key:img_v3_0218s_f081d575-d890-43bc-98cb-cd83b078407g)",
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=139"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+
+ [2410.05779] LightRAG: Simple and Fast Retrieval-Augmented Generation
+ Skip to main content
+ Search
+ Submit
+ Donate
+Log in 
+ Search arXiv
+ Press Enter to search · Advanced search
+Computer Science > Information Retrieval
+ arXiv:2410.05779 (cs)
+ [Submitted on 8 Oct 2024 (v1), last revised 28 Apr 2025 (this version, v3)]
+Title:LightRAG: Simple and Fast Retrieval-Augmented Generation
+Authors:Zirui Guo, Lianghao Xia, Yanhua Yu, Tu Ao, Chao Huang 
+View a PDF of the paper titled LightRAG: Simple and Fast Retrieval-Augmented Generation, by Zirui Guo and 4 other authors
+ View PDF
+ HTML (experimental)
+ Abstract:Retrieval-Augmented Generation (RAG) systems enhance large language models (LLMs) by integrating external knowledge sources, enabling more accurate and contextually relevant responses tailored to user needs. However, existing RAG systems have significant limitations, including reliance on flat data representations and inadequate contextual awareness, which can lead to fragmented answers that fail to capture complex inter-dependencies. To address these challenges, we propose LightRAG, which incorporates graph structures into text indexing and retrieval processes. This innovative framework employs a dual-level retrieval system that enhances comprehensive information retrieval from both low-level and high-level knowledge discovery. Additionally, the integration of graph structures with vector representations facilitates efficient retrieval of related entities and their relationships, significantly improving response times while maintaining contextual relevance. This capability is further enhanced by an incremental update algorithm that ensures the timely integration of new data, allowing the system to remain effective and responsive in rapidly changing data environments. Extensive experimental validation demonstrates considerable improvements in retrieval accuracy and efficiency compared to existing approaches. We have made our LightRAG open-source and available at the link: this https URL
+ Subjects:
+ Information Retrieval (cs.IR); Artificial Intelligence (cs.AI)
+ Cite as:
+ arXiv:2410.05779 [cs.IR]
+ (or 
+ arXiv:2410.05779v3 [cs.IR] for this version)
+ https://doi.org/10.48550/arXiv.2410.05779
+ Focus to learn more
+ arXiv-issued DOI via DataCite
+Submission history From: Zirui Guo [view email] 
+ [v1]
+ Tue, 8 Oct 2024 08:00:12 UTC (1,262 KB)
+ [v2]
+ Thu, 7 Nov 2024 10:44:59 UTC (1,261 KB)
+ [v3]
+ Mon, 28 Apr 2025 17:36:27 UTC (1,259 KB)
+ Full-text links:
+Access Paper:
+View a PDF of the paper titled LightRAG: Simple and Fast Retrieval-Augmented Generation, by Zirui Guo and 4 other authors
+View PDF
+HTML (experimental)
+TeX Source
+ view license
+Additional Features
+Audio Summary
+Current browse context:
+cs.IR
+ < prev
+   |   
+ next >
+ new
+ | 
+ recent
+ | 2024-10
+ Change to browse by:
+ cs
+ cs.AI
+References & Citations
+SciX
+Google Scholar
+Semantic Scholar
+ export BibTeX citation
+ Loading...
+BibTeX formatted citation
+ ×
+ loading...
+ Data provided by: 
+Bookmark
+ Bibliographic Tools
+Bibliographic and Citation Tools
+ Bibliographic Explorer Toggle
+ Bibliographic Explorer (What is the Explorer?)
+ Connected Papers Toggle
+ Connected Papers (What is Connected Papers?)
+ Litmaps Toggle
+ Litmaps (What is Litmaps?)
+ scite.ai Toggle
+ scite Smart Citations (What are Smart Citations?)
+ Code, Data, Media
+Code, Data and Media Associated with this Article
+ alphaXiv Toggle
+ alphaXiv (What is alphaXiv?)
+ Links to Code Toggle
+ CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+ DagsHub Toggle
+ DagsHub (What is DagsHub?)
+ GotitPub Toggle
+ Gotit.pub (What is GotitPub?)
+ Huggingface Toggle
+ Hugging Face (What is Huggingface?)
+ ScienceCast Toggle
+ ScienceCast (What is ScienceCast?)
+ Demos
+Demos
+ Replicate Toggle
+ Replicate (What is Replicate?)
+ Spaces Toggle
+ Hugging Face Spaces (What is Spaces?)
+ Spaces Toggle
+ TXYZ.AI (What is TXYZ.AI?)
+ Related Papers
+Recommenders and Search Tools
+ Link to Influence Flower
+ Influence Flower (What are Influence Flowers?)
+ Core recommender toggle
+ CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+ About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+ Which authors of this paper are endorsers? |
+ Disable MathJax (What is MathJax?)
+ We gratefully acknowledge support from our major funders,
+ member institutions, ,
+ and all contributors.
+ About ·
+ Help ·
+ Contact ·
+ Subscribe ·
+ Copyright ·
+ Privacy ·
+ Accessibility ·
+ Operational Status (opens in new tab)
