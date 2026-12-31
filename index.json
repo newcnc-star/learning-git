@@ -200,6 +200,30 @@
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-h3-ncnn-vulkan.md"
     },
     {
+      "id": "2026-12-31-horizon",
+      "title": "Horizon AI 新闻雷达，多源聚合 + 评分去重 + 每日中英简报",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c704365b4a4c108b30a7edd3aa",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "Thysrael/Horizon 24863 星(卡片15.9K为旧快照)、MIT、聚合 X/Telegram/Reddit/GitHub/Hacker News/RSS、AI 评分/去重/每日简报属实；但卡片「24小时在线情报员」与免费/零成本有前提——① 简报生成依赖 LLM（README 列 GPT/MiniMax 等 provider，须自带 API key 或模型），非全自动零成本；② X 的抓取需 Apify（付费）或 Playwright+cookies，非全免费；③ CLI 需 Node.js 22.20+，或装 Horizon skill 给 Claude Code/Codex/OpenCode/OpenClaw；④ 与团队「不要看门狗」铁律不冲突——其每日简报是 CLI/MCP 触发的定时产出，非我方自建常驻守护，部署时不得加 Restart=always 类看门狗",
+      "tags": [
+        "AI情报",
+        "新闻雷达",
+        "Horizon",
+        "MCP",
+        "每日简报",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/Thysrael/Horizon"
+      ],
+      "report_path": "reports/2026-12-31-horizon.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-horizon.md"
+    },
+    {
       "id": "2026-12-31-humanizer-skill",
       "title": "Humanizer 用 26 种写作模式去掉英文稿的 AI 腔",
       "date": "2026-12-31",
