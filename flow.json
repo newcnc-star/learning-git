@@ -1,0 +1,1044 @@
+{
+ "generated_at": "2027-01-01T03:10:00+08:00",
+ "flow": {
+  "identified": 129,
+  "included": 26,
+  "included_same_source": 8,
+  "info_local": 5,
+  "excluded": 90
+ },
+ "cards": {
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c510d22a0a4b2bb9229ef1948b": {
+   "message_id": "om_x100b7c510d22a0a4b2bb9229ef1948b",
+   "create_time": "2026-12-31 21:10",
+   "title": "Hong~分享：离谱！AI 视频生成这道难关，这回总算被踏平了！ \\n只要 4GB 内存、6GB 显存，本机就能跑起非量化版 MiniMax H3，画面连同立体声音频一起输出。 \\n\\n国内开源大佬 ",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-h3-ncnn-vulkan"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62a653b4a0c2a5b398aa87add": {
+   "message_id": "om_x100b7c62a653b4a0c2a5b398aa87add",
+   "create_time": "2026-12-31 04:50",
+   "title": "给你的 Muse 装上这 3 个视频创作神器，豆包和workbuddy也适用",
+   "cluster": "C",
+   "disposition": "included",
+   "report": "2026-12-31-toutiao-muse-video"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62ec453ca0c10a431c4109259": {
+   "message_id": "om_x100b7c62ec453ca0c10a431c4109259",
+   "create_time": "2026-12-31 04:31",
+   "title": "GitHub优秀开源项目LightRAG：查资料不用翻全库",
+   "cluster": "C",
+   "disposition": "included",
+   "report": "2026-12-31-lightrag"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c677a79d8a0df3ce8abdd5d8ab": {
+   "message_id": "om_x100b7c677a79d8a0df3ce8abdd5d8ab",
+   "create_time": "2026-12-31 00:37",
+   "title": "沃伦·巴菲特：若我一无所有重新开始，这就是我的具体计划！",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c675171a4b0dc350c4ca259ebf": {
+   "message_id": "om_x100b7c675171a4b0dc350c4ca259ebf",
+   "create_time": "2026-12-31 00:31",
+   "title": "挂个插件，DeepSeek V4.1 Flash反杀Opus卧槽，这数据有点离谱了。DeepSeek V4.1 Flash 装上一个叫 PathGuided 的插件，在 28 个真实世界的编码任务上跑",
+   "cluster": "C",
+   "disposition": "included",
+   "report": "2026-12-31-pathguided-workhorses"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c6752dd28a0c4e65057ac24d58": {
+   "message_id": "om_x100b7c6752dd28a0c4e65057ac24d58",
+   "create_time": "2026-12-31 00:30",
+   "title": "第一次用DSH先装这五个skill 第一次用DeepSeek Harness，先别急着装插件，Skill才是教它怎么干活的。archify画能点的架构图、MemOS跨会话记住你、PPT-Design-",
+   "cluster": "C",
+   "disposition": "included",
+   "report": "2026-12-31-dsh-five-skills"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7db11e84bcc290b691c2790ec": {
+   "message_id": "om_x100b7c7db11e84bcc290b691c2790ec",
+   "create_time": "2026-12-30 14:09",
+   "title": "iPad隐藏神技曝光！你绝对想不到！",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d0d3c6ca0deaa8369bc1254e": {
+   "message_id": "om_x100b7c7d0d3c6ca0deaa8369bc1254e",
+   "create_time": "2026-12-30 13:18",
+   "title": "重度使用体验：不同大模型代表的mbti #mbti #大模型 #codex #克劳德 #gemini",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d688704a4c42d7ec84bd6810": {
+   "message_id": "om_x100b7c7d688704a4c42d7ec84bd6810",
+   "create_time": "2026-12-30 13:11",
+   "title": "FDE前沿部署工程师教学 第5集 七步流程",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "课程视频，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7ca1a5dca0ddaa777fac5ac75": {
+   "message_id": "om_x100b7c7ca1a5dca0ddaa777fac5ac75",
+   "create_time": "2026-12-30 12:56",
+   "title": "10招拿下任何人，看懂人性，沟通不吃亏 不是圆滑，是懂人性。 这1个沟通心法，帮你搞定客户、同事、家人。学会少走很多弯路。 #人性智慧 #沟通技巧 #高情商 #职场干货",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c97bc4938dea8abba0b67bc0": {
+   "message_id": "om_x100b7c7c97bc4938dea8abba0b67bc0",
+   "create_time": "2026-12-30 12:50",
+   "title": "把这12个开源仓库串起来，一个人就能拍出电影级短片",
+   "cluster": "C",
+   "disposition": "included",
+   "report": "2026-12-31-twelve-open-repos"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7cffde2ca0dda53b594713c94": {
+   "message_id": "om_x100b7c7cffde2ca0dda53b594713c94",
+   "create_time": "2026-12-30 12:39",
+   "title": "AI + 宠物会是下一个风口？几个可落地方向AI 和宠物结合热度持续上涨，适合轻成本创业和自媒体转型。 不用养宠物、不用露脸，可以做拟人短剧、AI 素材、虚拟宠物 IP，还能搭配宠物用品带货。 内容好",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7ce09524a0dd852430df0e77d": {
+   "message_id": "om_x100b7c7ce09524a0dd852430df0e77d",
+   "create_time": "2026-12-30 12:39",
+   "title": "小红书工作流搭建攻略！B站独家教程，快速上手实战技巧！",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7cc256f0acdff8258d55b9041": {
+   "message_id": "om_x100b7c7cc256f0acdff8258d55b9041",
+   "create_time": "2026-12-30 12:30",
+   "title": "小米平板黑苹果 原生！这次可不能涨价吧？",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7ccbd400a4dd93c52848dafb0": {
+   "message_id": "om_x100b7c7ccbd400a4dd93c52848dafb0",
+   "create_time": "2026-12-30 12:28",
+   "title": "别把旧 iPad 扔了！用AI把 iPad mini 2 改造成一块私人工作看板",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73bf9e58b4c180951609d35c1": {
+   "message_id": "om_x100b7c73bf9e58b4c180951609d35c1",
+   "create_time": "2026-12-30 11:48",
+   "title": "推荐5个新手必装的deepseek harness插件 #AI #deepseek #AI工具推荐 #工具内容",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7392a1c0a4c46ca6ce9cba529": {
+   "message_id": "om_x100b7c7392a1c0a4c46ca6ce9cba529",
+   "create_time": "2026-12-30 11:43",
+   "title": "企业Agent落地实操方法：让Agent进公司干好活 这条视频一次讲透企业Agent落地的完整架构，企业AI转型实操干货。企业AI落地为什么接了ERP、CRM和企业知识库还是不好用？核心缺的是一套完整",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "方法论，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73f43bc8b0c3c69a21fd7446c": {
+   "message_id": "om_x100b7c73f43bc8b0c3c69a21fd7446c",
+   "create_time": "2026-12-30 11:34",
+   "title": "90后程序员靠“白嫖”GitHub项目，接私单狂赚20万",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "观点帖，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73e9406c78c2d60fed8c26342": {
+   "message_id": "om_x100b7c73e9406c78c2d60fed8c26342",
+   "create_time": "2026-12-30 11:28",
+   "title": "狂揽 2.9 万 Star，又一个多 Agent 神器爆了！",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-paseo"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73c1d868acdfafd98b0fdbc8d": {
+   "message_id": "om_x100b7c73c1d868acdfafd98b0fdbc8d",
+   "create_time": "2026-12-30 11:22",
+   "title": "土豆姐提示词模板原文-头条搜索",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73cc7d3cb4dd2f6da4f914b89": {
+   "message_id": "om_x100b7c73cc7d3cb4dd2f6da4f914b89",
+   "create_time": "2026-12-30 11:19",
+   "title": "送炒鸡的无人机停航了，洗幕墙的订单还没起来：临沂一个小老板的低空两年",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c733388eca4de4c10a513ff9a0": {
+   "message_id": "om_x100b7c733388eca4de4c10a513ff9a0",
+   "create_time": "2026-12-30 11:17",
+   "title": "DeepSeek + GEO+SEO做独立站，已经近乎无敌最近拿DeepSeek跑了好几个独立站场景，液压接头、人体工学办公椅、泳装定制都试过。关键词筛准、内容框架和网站结构顺着AI的读法调完，Goo",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "经验帖，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73354430bcc3cedb1b4d36a81": {
+   "message_id": "om_x100b7c73354430bcc3cedb1b4d36a81",
+   "create_time": "2026-12-30 11:17",
+   "title": "嘉立创独家！深度探索PCB原理图绘制新境界 (1)",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7306ddecb4c0d96439f941504": {
+   "message_id": "om_x100b7c7306ddecb4c0d96439f941504",
+   "create_time": "2026-12-30 11:03",
+   "title": "做自媒体赚钱真的很简单 #自媒体创业 #普通人做自媒体 #自媒体干货分享 #自媒体赚钱 #新手做自媒体",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c725e313ca8c2c9f9e59505a53": {
+   "message_id": "om_x100b7c725e313ca8c2c9f9e59505a53",
+   "create_time": "2026-12-30 09:40",
+   "title": "本地 30B 模型跑得慢？Muse Glimmer 1.5 榨干8G–32G 显卡显存提速攻略",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-muse-glimmer-1-5"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c72461d7c88c104d00f0384cc7": {
+   "message_id": "om_x100b7c72461d7c88c104d00f0384cc7",
+   "create_time": "2026-12-30 09:38",
+   "title": "第一部 AI 漫剧做完，说几句实在经验最近试着自己搓了一部 AI 漫剧，没美术基础，也没正经剪过片，本来以为跟着工具点点就能出片，实际上手才发现，坑还真不少。\\t前后折腾了几遍，总算把整条流程跑通了。",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "经验帖，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c724c0b90acddd2425ada9f5c0": {
+   "message_id": "om_x100b7c724c0b90acddd2425ada9f5c0",
+   "create_time": "2026-12-30 09:36",
+   "title": "我用Work Buddy+运维＝绝杀！（已跑通，可照搬）",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c70240064a4c0d223c226bac6d": {
+   "message_id": "om_x100b7c70240064a4c0d223c226bac6d",
+   "create_time": "2026-12-30 07:47",
+   "title": "顶级的 Muse，硬是被很多人用成了一个低配版的豆包",
+   "cluster": "C",
+   "disposition": "included",
+   "report": "2027-01-01-muse-seven-skills"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c70699b4ca0dc2816540ee8086": {
+   "message_id": "om_x100b7c70699b4ca0dc2816540ee8086",
+   "create_time": "2026-12-30 07:29",
+   "title": "AI带来巨大商业机会，巨头正在抢占办公平台，在未来这类平台会迎来爆发！#科技  #产业  #商业  #认知",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c706b0bf0a0c21d1679d40fbc2": {
+   "message_id": "om_x100b7c706b0bf0a0c21d1679d40fbc2",
+   "create_time": "2026-12-30 07:29",
+   "title": "最近比较火的 5 个大模型 Qwen3.8 Flash Next，mistral 5 nano，Qwen4 35B，glimmer 1.5 同时测试，哪个更适合你#分享我的实用经验 #本地部署大模型 ",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡，无一手数据"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c704365b4a4c108b30a7edd3aa": {
+   "message_id": "om_x100b7c704365b4a4c108b30a7edd3aa",
+   "create_time": "2026-12-30 07:23",
+   "title": "GitHub 上这个 AI 新闻雷达已经冲到 15.9K Star 了！终于不用每天在 X、Reddit 和各种技术社区里大海捞针了！这个开源项目 Horizon，相当于给自己配了一个 24 小时在线",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-horizon"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77ab5648a0c291ec9f5990ee2": {
+   "message_id": "om_x100b7c77ab5648a0c291ec9f5990ee2",
+   "create_time": "2026-12-30 07:12",
+   "title": "GitHub 上发现一个很有意思的开源项目：OpenFilm，已经获得 11.7 K Star。它最大的特点，就是把视频制作变成网页开发。每个镜头都可以通过 HTML、CSS 和动画代码生成，再由 A",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-openfilm"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7793e914a4c213ddaa196e16e": {
+   "message_id": "om_x100b7c7793e914a4c213ddaa196e16e",
+   "create_time": "2026-12-30 07:10",
+   "title": "ERP 的时代，彻底结束了！",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7786c284a0c212530981739b7": {
+   "message_id": "om_x100b7c7786c284a0c212530981739b7",
+   "create_time": "2026-12-30 07:04",
+   "title": "3亿人围观的提示词，亲测有效！#ai #提示词 #ai副业 #干货分享 #个人成长",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77f492e4a0c1a210067101723": {
+   "message_id": "om_x100b7c77f492e4a0c1a210067101723",
+   "create_time": "2026-12-30 07:00",
+   "title": "2倍加速，8GB显卡就能跑！",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-strata-0239-deepseek-v41"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77e25ce8a0de4b546a5e665bd": {
+   "message_id": "om_x100b7c77e25ce8a0de4b546a5e665bd",
+   "create_time": "2026-12-30 06:57",
+   "title": "很多人问，今年国补为什么突然不补彩电冰箱手机了？改成了补燃气管道、住宅电梯、坐便器扶手——这不是补贴缩水，这是国家换了个打法。先看这轮补贴清单有多“细”：厨房的燃气报警器、自闭阀、连接软管，补50%；",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77e77b30a4de2e44cb23462af": {
+   "message_id": "om_x100b7c77e77b30a4de2e44cb23462af",
+   "create_time": "2026-12-30 06:56",
+   "title": "Neo-Omni 2B 上线 Hugging Face：轻量级多模态模型的新思路",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-neo-omni"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77ef04e4a0dd87070ded6eae4": {
+   "message_id": "om_x100b7c77ef04e4a0dd87070ded6eae4",
+   "create_time": "2026-12-30 06:54",
+   "title": "GitHub优秀开源项目LocalAI：没显卡也能在自己电脑跑AI",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-localai"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c766b56a0a0c169ce620278c1d": {
+   "message_id": "om_x100b7c766b56a0a0c169ce620278c1d",
+   "create_time": "2026-12-30 05:12",
+   "title": "字节跳动直接开源了一套超级 AI 员工系统，GitHub 狂揽 8.68 万 Stars！🤯把它和 Muse 结合起来，你只需要下达一个任务，就能让 AI 自己组建团队、分配工作、协同执行，最后把成品",
+   "cluster": "B",
+   "disposition": "included",
+   "report": "2027-01-01-deerflow"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c02920a4c84c4616afd7bf7e62": {
+   "message_id": "om_x100b7c02920a4c84c4616afd7bf7e62",
+   "create_time": "2026-12-29 16:22",
+   "title": "太震撼了，这才是AI打开的方式！唐诗宋词谁更强？ #人文  #唐诗宋词",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c029fa9c538c27a574b0251b90": {
+   "message_id": "om_x100b7c029fa9c538c27a574b0251b90",
+   "create_time": "2026-12-29 16:19",
+   "title": "用 GPT-6.3 Astra 指挥 Mira 搭视频工厂",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c02f18678b4defee5174c128bb": {
+   "message_id": "om_x100b7c02f18678b4defee5174c128bb",
+   "create_time": "2026-12-29 16:14",
+   "title": "4.8GB 打赢了 681.5GB？？？ 一个只有 4.8GB 的本地 AI 模型，居然在 MMLU-Pro 上干过了体积是它142倍、拥有6750亿参数的 Mistral Large 3。 看下官方",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-neutrino-2"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c19067320a0dff9bcd60cd30a5": {
+   "message_id": "om_x100b7c19067320a0dff9bcd60cd30a5",
+   "create_time": "2026-12-29 05:28",
+   "title": "232个AI员工一键部署 #干货分享 #AI #github #人工智能 #AI工具",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯图片卡，视频截图无 repo 链接可核"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c1979aa84a4c29fa0e1fe6a4b5": {
+   "message_id": "om_x100b7c1979aa84a4c29fa0e1fe6a4b5",
+   "create_time": "2026-12-29 05:24",
+   "title": "想用 AI 搞副业，却不知道从哪里开始？把这个仓库丢给 Muse 帮你筛方向！💰GitHub 最近单日狂涨 1300+ 星的中文开源仓库（ai-money-maker-handbook），把 440 ",
+   "cluster": "B",
+   "disposition": "info_local",
+   "reason": "内容型仓库（AI 副业合集），非工具，留本机 info/"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c18989720a0de42e872c073d1c": {
+   "message_id": "om_x100b7c18989720a0de42e872c073d1c",
+   "create_time": "2026-12-29 04:58",
+   "title": "WorkBuddy接入开源工具，在Z-Library自由下载免费电子图书",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "使用经验，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c188acf8ca4dffd96330b88b0e": {
+   "message_id": "om_x100b7c188acf8ca4dffd96330b88b0e",
+   "create_time": "2026-12-29 04:53",
+   "title": "逼AI优化100倍！看懂xQc和土豆姐后，我把许愿式编程升到2.0。",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c162c2df8a4c295402f2a7c815": {
+   "message_id": "om_x100b7c162c2df8a4c295402f2a7c815",
+   "create_time": "2026-12-28 17:04",
+   "title": "为什么新手自媒体做不起来，多半卡在这四步。",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c154eecb8acc17564b5863fce5": {
+   "message_id": "om_x100b7c154eecb8acc17564b5863fce5",
+   "create_time": "2026-12-28 15:30",
+   "title": "8.4万星！专治AI腔的免费技能火了",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-humanizer-skill"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c2d749b28a4c0f08929792096b": {
+   "message_id": "om_x100b7c2d749b28a4c0f08929792096b",
+   "create_time": "2026-12-28 06:39",
+   "title": "没想到！WorkBuddy+Blender 制作建筑施工三维场景，从场地规划到建筑主体，带你打通全流程",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "使用经验，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c2d6326a4a0df583aa4cc5cb4e": {
+   "message_id": "om_x100b7c2d6326a4a0df583aa4cc5cb4e",
+   "create_time": "2026-12-28 06:36",
+   "title": "谁说AI不赚钱？ 小伙子用AI手搓小工具给老师，一下赚了一百多万。 #低成本创业分享 #如何用ai提升自己的工作 #ai创业 #如何通过ai赚钱 #普通人如何学习ai",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频/观点"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c24206ed4a8dfa7c2720718fa2": {
+   "message_id": "om_x100b7c24206ed4a8dfa7c2720718fa2",
+   "create_time": "2026-12-27 20:39",
+   "title": "太炸裂了！微软竟然开源了一个 AI 科研工作室，它把科研过程中最麻烦的选题和成果展示，都交给 AI 来帮你完成。#人工智能 #科研工具 #论文 #科研 #AI",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡，无具体项目名"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c3e84e5a0a0dc47ea8898558d3": {
+   "message_id": "om_x100b7c3e84e5a0a0dc47ea8898558d3",
+   "create_time": "2026-12-27 14:13",
+   "title": "普通人如何靠AI翻身？这位小镇男孩靠AI半年入百万，他是如何改变自己的人生的",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c3e891c70a4def7dc4392bf48e": {
+   "message_id": "om_x100b7c3e891c70a4def7dc4392bf48e",
+   "create_time": "2026-12-27 14:13",
+   "title": "Qwen4-35B-A3B+Strata Qwen4-35B-A3B无限制模型搭配Strata桌面版一键本地部署教程：原生支持百万上下文与多模态识图，代码、Agent及多模态表现大幅领先Qwen3.8",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c3ee3a06ca0c2f789f0a967a10": {
+   "message_id": "om_x100b7c3ee3a06ca0c2f789f0a967a10",
+   "create_time": "2026-12-27 14:06",
+   "title": "AI圈狠狠炸锅了!上交大一出手，直接引爆GitHub!",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡，无项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c339c7dd4a0c27966fefbe8582": {
+   "message_id": "om_x100b7c339c7dd4a0c27966fefbe8582",
+   "create_time": "2026-12-27 10:51",
+   "title": "15 秒视频从 29 秒压到 6 秒：MiniMax H3 再次提速，动的地方谁都没想到",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c373246e4a0b0b28f5c7d23127": {
+   "message_id": "om_x100b7c373246e4a0b0b28f5c7d23127",
+   "create_time": "2026-12-27 05:55",
+   "title": "零基础转行AI薪资解密 #大模型#Agent#人工智能#大模型开发#AI",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频/课程，无项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c37380b1ca0b1c767a58f343dd": {
+   "message_id": "om_x100b7c37380b1ca0b1c767a58f343dd",
+   "create_time": "2026-12-27 05:53",
+   "title": "AI变现网站组合 AI变现网站组合：小程序+自媒体+AI #AI #自媒体 #小程序",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c372225e0a0b29f1568ef9f1ac": {
+   "message_id": "om_x100b7c372225e0a0b29f1568ef9f1ac",
+   "create_time": "2026-12-27 05:51",
+   "title": "还在手动写提示词？高手都交给 AI 自己生成 #AI #AI提示词 #AI指令 #ai干货分享",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c3582ba00a4b166c140613a742": {
+   "message_id": "om_x100b7c3582ba00a4b166c140613a742",
+   "create_time": "2026-12-27 04:00",
+   "title": "GitHub狂揽3.4万星！硅谷顶级 AI 知识库方案升级了",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-gbrain"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dce77a398a4dc3c85038db23e7": {
+   "message_id": "om_x100b7dce77a398a4dc3c85038db23e7",
+   "create_time": "2026-12-26 19:23",
+   "title": "不会还有人不喜欢吧？豆包可以帮你赚钱#在家办公的真实状态 @豆包 @抖音求真",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dda9e69c0a0b14339bcaf736b6": {
+   "message_id": "om_x100b7dda9e69c0a0b14339bcaf736b6",
+   "create_time": "2026-12-26 06:24",
+   "title": "FreeVideo+本地H3｜12分钟自动生成60秒科幻短片 不懂分镜，不会运镜，干脆让 AI 当导演。 FreeVideo 负责自动化编排，再请出老朋友 Tela、CodecOPSD 和 Ultra",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd974b12ca4c469c85194b14b7": {
+   "message_id": "om_x100b7dd974b12ca4c469c85194b14b7",
+   "create_time": "2026-12-26 04:35",
+   "title": "MiniMax H3 又进化了！内存暴降20G！ MiniMax H3",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7ddc59c340acb13c50406c5a9a1": {
+   "message_id": "om_x100b7ddc59c340acb13c50406c5a9a1",
+   "create_time": "2026-12-25 22:45",
+   "title": "Claude Code团队发布新版最佳实践，CLAUDE.md需要重新调整了！",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "无具体 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd37fa9fca4b0a2a7b2a34d909": {
+   "message_id": "om_x100b7dd37fa9fca4b0a2a7b2a34d909",
+   "create_time": "2026-12-25 21:43",
+   "title": "RTX 30_40破解隐藏AI算力，性能轻松翻倍！瞬间涨价1.6倍",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd2fad7e4a4b3f3896b5c5dbe6": {
+   "message_id": "om_x100b7dd2fad7e4a4b3f3896b5c5dbe6",
+   "create_time": "2026-12-25 21:10",
+   "title": "谷歌放大招！GEMINICLI开源免费！",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd17ef52cb4b3e3c8ddbafdbb0": {
+   "message_id": "om_x100b7dd17ef52cb4b3e3c8ddbafdbb0",
+   "create_time": "2026-12-25 19:26",
+   "title": "Strata AI 速度暴涨，低显存也能跑 DeepSeek-V4.1-Flash-1214！",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-strata-0239-deepseek-v41"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd16ace0ca0b2d5fa5bb475cc2": {
+   "message_id": "om_x100b7dd16ace0ca0b2d5fa5bb475cc2",
+   "create_time": "2026-12-25 19:23",
+   "title": "Strata AI 速度暴涨，低显存也能跑 DeepSeek-V4.1-Flash-1214！",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-strata-0239-deepseek-v41"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd0e042b0a4b2c6517cd4ea949": {
+   "message_id": "om_x100b7dd0e042b0a4b2c6517cd4ea949",
+   "create_time": "2026-12-25 18:52",
+   "title": "Hermes和DSH的新对手？一夜 2600星的 Alma：手把手带你看清6个特点",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-alma"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd00ff958a0c2a916bdfed696f": {
+   "message_id": "om_x100b7dd00ff958a0c2a916bdfed696f",
+   "create_time": "2026-12-25 18:23",
+   "title": "万元显卡白买了？微软开源神器，普通CPU断网跑大模型！ 以前想在自己电脑上跑个大模型，没张上万块的高端显卡根本带不动！微软把自家的 1-bit 推理框架做成了 MIT 开源项目，已拿下 42,599 ",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-bitnet-1bit"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd6e59154acc1976a4d7a27ce8": {
+   "message_id": "om_x100b7dd6e59154acc1976a4d7a27ce8",
+   "create_time": "2026-12-25 16:35",
+   "title": "零成本永久免费：DuckDNS 注册域名、创建密钥，适配飞牛 fnOS",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "使用教程，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd5bc70eca0b32c6db6ed5fd49": {
+   "message_id": "om_x100b7dd5bc70eca0b32c6db6ed5fd49",
+   "create_time": "2026-12-25 15:45",
+   "title": "5 倍加速，12GB 显卡就能跑！DeepSeek-V4.1-Flash-1214 Strata版 AI 大模型一键本地部署",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-strata-0239-deepseek-v41"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7de9b14aed00ddf912f0d6855af": {
+   "message_id": "om_x100b7de9b14aed00ddf912f0d6855af",
+   "create_time": "2026-12-25 11:16",
+   "title": "“大睡理论”有了实操版！Claude Code之父晒出12条心得",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7de3544048a0b329cb882d88cac": {
+   "message_id": "om_x100b7de3544048a0b329cb882d88cac",
+   "create_time": "2026-12-25 03:25",
+   "title": "炸穿天花板！ComfyUI神级更新！老卡狂喜告别爆显存！ComfyUI 炸了。0.50.0 正式版，今晚刚出。如果你还在用 0.49 甚至更低版本，听我一句劝：立刻、马上、现在就去升级。为什么？因为这",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-comfyui-050"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7de046bdd0a0b3df09db5b683c5": {
+   "message_id": "om_x100b7de046bdd0a0b3df09db5b683c5",
+   "create_time": "2026-12-24 23:55",
+   "title": "我去！闲鱼卖虚拟资料的，这下真能少操不少心了！GitHub 上一个开源项目，Star 已经冲到 2900+，简直把虚拟资料卖家的日常活儿全包了。多账号管理、AI 客服、批量上架、自动发货、每日擦亮、卡",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯图片卡，图片无 repo 链接可核"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df8800fb8a4dc26a55feee7ad1": {
+   "message_id": "om_x100b7df8800fb8a4dc26a55feee7ad1",
+   "create_time": "2026-12-24 15:42",
+   "title": "2027银发经济预计破10万亿：不靠卖货的人反而更吃香？",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df883f3e4b4deaba7c420a22d2": {
+   "message_id": "om_x100b7df883f3e4b4deaba7c420a22d2",
+   "create_time": "2026-12-24 15:42",
+   "title": "一个 GitHub 仓库，把美国付费墙里的 AI 资料免费搬",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "涉版权合规（搬运付费墙内容），留本机"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df88656a094ddd01d1d703dccf": {
+   "message_id": "om_x100b7df88656a094ddd01d1d703dccf",
+   "create_time": "2026-12-24 15:40",
+   "title": "一键部署上百个AI员工 #ai经验分享 #人工智能ai工具 #ai工作效率 #agent开发 #企业ai落地",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df8f8a76ca0c2bb26eb1154e32": {
+   "message_id": "om_x100b7df8f8a76ca0c2bb26eb1154e32",
+   "create_time": "2026-12-24 15:36",
+   "title": "【2026年，国内开发者用AI挣钱的6条真实路径（附成本账单）前言：先泼一盆冷水 打开小红书和朋友圈，到处是“用AI月入十 - 掘金】",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df8ff2504b8c17b6e25ed4a02f": {
+   "message_id": "om_x100b7df8ff2504b8c17b6e25ed4a02f",
+   "create_time": "2026-12-24 15:34",
+   "title": "2027年普通人靠AI赚到第一笔7万元，不用写代码只要8个本",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df8ef332ca8c3c2e49bdf083f6": {
+   "message_id": "om_x100b7df8ef332ca8c3c2e49bdf083f6",
+   "create_time": "2026-12-24 15:30",
+   "title": "你们说以后还会有智能家居设计师吗？ #数码科技 #智能家居 #米家 #AI #GPT",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df82dfc9cacddbd4296380d556": {
+   "message_id": "om_x100b7df82dfc9cacddbd4296380d556",
+   "create_time": "2026-12-24 15:13",
+   "title": "workbuddy接上openmotion，一句话剪视频！ OpenMotion 是 GitHub 上的开源项目。这条分享怎么把它接到 WorkBuddy，用一条参考视频做出可编辑的动效，个人使用经验",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-openmotion"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df84476d8b4dd07f063c146124": {
+   "message_id": "om_x100b7df84476d8b4dd07f063c146124",
+   "create_time": "2026-12-24 14:50",
+   "title": "全国住房城乡建设工作会议：2027年加快发展智能建造 深化建筑信息模型（BIM）技术应用",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "政策资讯，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dffa186c0a8c2174ec6277ea16": {
+   "message_id": "om_x100b7dffa186c0a8c2174ec6277ea16",
+   "create_time": "2026-12-24 14:43",
+   "title": "让我富到怀疑人生的终极财富法则",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dffaf7f58b0c2b10abdd1278e3": {
+   "message_id": "om_x100b7dffaf7f58b0c2b10abdd1278e3",
+   "create_time": "2026-12-24 14:39",
+   "title": "AI 时代，什么能力最值钱？这位老外讲得最透彻，让我真正开窍了",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dff880a50bcc2b607586dfac43": {
+   "message_id": "om_x100b7dff880a50bcc2b607586dfac43",
+   "create_time": "2026-12-24 14:32",
+   "title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfe4483bca4dc20a3a9bcd72e7": {
+   "message_id": "om_x100b7dfe4483bca4dc20a3a9bcd72e7",
+   "create_time": "2026-12-24 12:33",
+   "title": "36分钟精通Hermes Agent！",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfe46bc9ca0c2f61a5151e81fd": {
+   "message_id": "om_x100b7dfe46bc9ca0c2f61a5151e81fd",
+   "create_time": "2026-12-24 12:33",
+   "title": "搞钱界天花板，连电脑都没有，却靠AI创业年入5000万？她的脑子太灵活了，一般人想不到",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfdbb7ba8a4c2d026080ddc4cc": {
+   "message_id": "om_x100b7dfdbb7ba8a4c2d026080ddc4cc",
+   "create_time": "2026-12-24 12:28",
+   "title": "DeepSeek分析：搞钱的第一性原理：直接击碎90％人的无效努力",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfd97485ca4c23232ad3649311": {
+   "message_id": "om_x100b7dfd97485ca4c23232ad3649311",
+   "create_time": "2026-12-24 12:20",
+   "title": "AI创业单月1300萬，我都做对了什么？ #AI创业 #商业思维 #陈厂长 #中隐会 #商业认知 #经验分享",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfd9d0570acc3cf861c4173437": {
+   "message_id": "om_x100b7dfd9d0570acc3cf861c4173437",
+   "create_time": "2026-12-24 12:19",
+   "title": "炸穿！干掉ChatGPT！最强AI工具竟是这个国产黑马？我翻了翻本周 GitHub 涨星最快的 5 个项目。看完之后，我只有一个结论：大家已经不满足于跟 AI 聊天了。第五名，Magnitude。一个",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "营销引子，无具体项目名"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfd9ec894a0dfeb0d75e97db46": {
+   "message_id": "om_x100b7dfd9ec894a0dfeb0d75e97db46",
+   "create_time": "2026-12-24 12:18",
+   "title": "坏了，建筑师七八万的活，Claude花200块就画出来了 #Anthropic #Claude #建筑设计 #大模型",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡，无具体项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfd890c2ca8dd83853b419f8e3": {
+   "message_id": "om_x100b7dfd890c2ca8dd83853b419f8e3",
+   "create_time": "2026-12-24 12:15",
+   "title": "看懂 Harness，先认识这五个词 让 AI 整理 2000 张照片，模型只管想下一步，真正动手的，是包在模型外面的那层程序，叫 Harness。它带着一套工具，能建文件夹、搬照片，叫 Tools（",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡（概念科普），无具体项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfdf70854a0c15da5a7df48a06": {
+   "message_id": "om_x100b7dfdf70854a0c15da5a7df48a06",
+   "create_time": "2026-12-24 12:12",
+   "title": "做自媒体10个月涨粉30万：我的选题和逐字稿工作流",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dfdf6ed4ca0ddbbde8eb5217d8": {
+   "message_id": "om_x100b7dfdf6ed4ca0ddbbde8eb5217d8",
+   "create_time": "2026-12-24 12:11",
+   "title": "DeepSeek Harness 插件 dsh-image-gen 0.14.1：从画图扩到视频，首尾帧能接上",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-dsh-image-gen"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df29740e4acc2f9fe61e191c2c": {
+   "message_id": "om_x100b7df29740e4acc2f9fe61e191c2c",
+   "create_time": "2026-12-24 08:55",
+   "title": "我把剪映卸载了，换成这个仅7.5MB、可以定制化的视频编辑器 已经把剪映、所有视频编辑器全卸载了🎬 接下来只用这一款。GitHub 2.2K 星⭐ 中文名叫编辑室（EditRoom），完全免费开源，是",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-editroom"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df2db6ff0acc10586fb00dd672": {
+   "message_id": "om_x100b7df2db6ff0acc10586fb00dd672",
+   "create_time": "2026-12-24 08:37",
+   "title": "张一鸣：三个赛道一个方法，普通人选一个干一年，就能财富自由",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df1f90ca0a0b166bc6b9295f50": {
+   "message_id": "om_x100b7df1f90ca0a0b166bc6b9295f50",
+   "create_time": "2026-12-24 07:38",
+   "title": "WorkBuddy 怎么连 GitHub？连上后怎么找项目 github上有很多好用额开源项目，大家可以在做开发之前或者有些技能想使用的时候第一时间先去github找找看有没有类似的开源项目，这样在别",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df1f8d354a0b3cfd5c71d178b5": {
+   "message_id": "om_x100b7df1f8d354a0b3cfd5c71d178b5",
+   "create_time": "2026-12-24 07:38",
+   "title": "量房不用卷尺！开源Skill看视频建Blender场景",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡，无具体项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df1ffb4eca8b2ed44b3f6ffc1c": {
+   "message_id": "om_x100b7df1ffb4eca8b2ed44b3f6ffc1c",
+   "create_time": "2026-12-24 07:36",
+   "title": "神的分身！亲测OpenAI的Skydive，一句话自己安装剪映开始剪辑。 #Skydive #OpenAI #ChatGPT #剪辑",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df1e0c598a0b225bb895b1046c": {
+   "message_id": "om_x100b7df1e0c598a0b225bb895b1046c",
+   "create_time": "2026-12-24 07:36",
+   "title": "workbuddy连接上GitHub，立马变聪明，有了GitHub，技能水平直接起飞！ ＃workbuddy ＃GitHub ＃ai知识分享 ＃ai干货分享",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df03df0d0a0b36ca2d4dfab1a9": {
+   "message_id": "om_x100b7df03df0d0a0b36ca2d4dfab1a9",
+   "create_time": "2026-12-24 06:12",
+   "title": "12G显存3060配X99，跑Qwen4-35B飙63t/s 老平台别急着扔！12G显存RTX 3060 + “捡垃圾神板”X99 + E5-2696 v3，用Strata引擎本地部署Qwen4-35",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-qwen4-35b-a3b-local"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d8960dc6ca8b22a95681db94f0": {
+   "message_id": "om_x100b7d8960dc6ca8b22a95681db94f0",
+   "create_time": "2026-12-23 21:55",
+   "title": "Qwen4-Coder390, 它来了 Qwen4-Coder390, 它来了Qwen4-Coder390 Is Here 标题里的 Qwen4-Coder390 其实就是 Agentic387: 作",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-qwen4-35b-a3b-local"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d839508f888dfa6a99be987d05": {
+   "message_id": "om_x100b7d839508f888dfa6a99be987d05",
+   "create_time": "2026-12-23 15:52",
+   "title": "Strata升级，12G的3060跑DeepSeek新版，速度翻了7.7倍",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-strata-0239-deepseek-v41"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d8309906ca4de23918f6ecb026": {
+   "message_id": "om_x100b7d8309906ca4de23918f6ecb026",
+   "create_time": "2026-12-23 15:12",
+   "title": "3060 12G 别急着换卡！满血版的 Qwen4-35B 120K上下文每秒120token",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-qwen4-35b-a3b-local"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d9e45b784a0b02b1fb49238a04": {
+   "message_id": "om_x100b7d9e45b784a0b02b1fb49238a04",
+   "create_time": "2026-12-23 00:09",
+   "title": "WorkBuddy能白嫖Nano Banana 3和GPT Image 2.6直接生图了！",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dadcb0dc8a0b2d5cf0b9810af6": {
+   "message_id": "om_x100b7dadcb0dc8a0b2d5cf0b9810af6",
+   "create_time": "2026-12-22 05:21",
+   "title": "当ChatGPT接上3d打印机…… #拓竹x2d#3d打印",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7da009fb0cb0b4ce47be22a0e81": {
+   "message_id": "om_x100b7da009fb0cb0b4ce47be22a0e81",
+   "create_time": "2026-12-21 23:23",
+   "title": "我的同事都不是人GPT-6.3 AstraGemini 4 NeonGoogle AntigravityDeepSeek V4.1-Flash-1214\\t同时使用爽歪歪，甚至反重力里面还有Claud",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯图片微头条，无具体项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7da008dfe4a0b2f55a0b08b1c49": {
+   "message_id": "om_x100b7da008dfe4a0b2f55a0b08b1c49",
+   "create_time": "2026-12-21 23:23",
+   "title": "腾讯把GPT-6.3塞进WorkBuddy，普通人终于不用再当AI旁观者了。12月16日，腾讯WorkBuddy国际版正式官宣接入GPT-6.3 Astra。这个消息一出，科技圈直接炸了锅。简单说，就",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "资讯，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7da07cb2b4b0b25010289fc6d45": {
+   "message_id": "om_x100b7da07cb2b4b0b25010289fc6d45",
+   "create_time": "2026-12-21 23:18",
+   "title": "这应该是全网最完整的GPT-6.3Astra使用教程！",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7da0602d44acb2a43ee6ae0cc37": {
+   "message_id": "om_x100b7da0602d44acb2a43ee6ae0cc37",
+   "create_time": "2026-12-21 23:17",
+   "title": "codex现在可以接入CAD全自动画图 这个github上的免费AI开源神装，你需要现在就装上#分享你的AI生成指令 #创作者中心 #创作灵感",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡，无具体项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7da06e385ca8b178dccd0a21e70": {
+   "message_id": "om_x100b7da06e385ca8b178dccd0a21e70",
+   "create_time": "2026-12-21 23:13",
+   "title": "GitHub又杀出5个免费狠项目，个个能直接装",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "营销引子，无具体项目名"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7da7a4aff8a0b2b5dbfee152c86": {
+   "message_id": "om_x100b7da7a4aff8a0b2b5dbfee152c86",
+   "create_time": "2026-12-21 22:58",
+   "title": "Hermes 手机版结束邀请制正式开放了！手把手教你 4 步同步电脑使用",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "应用功能资讯，无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7db9797e08acc2df8c757d2934f": {
+   "message_id": "om_x100b7db9797e08acc2df8c757d2934f",
+   "create_time": "2026-12-21 15:21",
+   "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dbcff9134a0b10b494196e1086": {
+   "message_id": "om_x100b7dbcff9134a0b10b494196e1086",
+   "create_time": "2026-12-21 10:12",
+   "title": "不用买服务器了！WorkBuddy写代码，EdgeOne免费",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dbc01be1484b48ea8134d648a0": {
+   "message_id": "om_x100b7dbc01be1484b48ea8134d648a0",
+   "create_time": "2026-12-21 09:46",
+   "title": "周末让AI免费开了个美国号码，不绑卡白嫖5美元额度全过程",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dbc092d6ca4b48da6e4e216202": {
+   "message_id": "om_x100b7dbc092d6ca4b48da6e4e216202",
+   "create_time": "2026-12-21 09:44",
+   "title": "本周亲测3个免费AI额度：每天白嫖25美元的那个最稳",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dbc6f3efca4b17845fe0810c76": {
+   "message_id": "om_x100b7dbc6f3efca4b17845fe0810c76",
+   "create_time": "2026-12-21 09:34",
+   "title": "ChatGPT 有个隐藏模式叫「无限个人导师」。#AI搞学习howto #howto修炼提问力 #howto用好AI #搞钱思路 #AI学习 #AI搞事业howto #未来风口 #CHATGPT #学",
+   "cluster": "B",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dbc43e304a4b2fa4f2454d7acb": {
+   "message_id": "om_x100b7dbc43e304a4b2fa4f2454d7acb",
+   "create_time": "2026-12-21 09:28",
+   "title": "11.9万星！这个开源工具让AI彻底变聪明了",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "营销引子，无具体项目名"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7db4b2d6a4a4b02beae71d99009": {
+   "message_id": "om_x100b7db4b2d6a4a4b02beae71d99009",
+   "create_time": "2026-12-21 01:26",
+   "title": "Windows 操作最牛skill来啦！ #windows系统 #GitHub #skill #浏览器操作 #workbuddy",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "纯视频卡无正文"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d4d746fa4a0c1515a27d6f7c47": {
+   "message_id": "om_x100b7d4d746fa4a0c1515a27d6f7c47",
+   "create_time": "2026-12-20 16:36",
+   "title": "Qwen4-35B-A3B 本地部署之三：消费级显卡部署实战 8GB、12GB",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-qwen4-35b-a3b-local"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d6bae8a10a0c0d10ef2eebe9b9": {
+   "message_id": "om_x100b7d6bae8a10a0c0d10ef2eebe9b9",
+   "create_time": "2026-12-19 11:46",
+   "title": "DeepSeek 748B 开源了！12G 显卡就能跑，接近九成原版水平",
+   "cluster": "A",
+   "disposition": "included_same_source",
+   "report": "2026-12-31-strata-0239-deepseek-v41"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d068be700a4c4a049c79217653": {
+   "message_id": "om_x100b7d068be700a4c4a049c79217653",
+   "create_time": "2026-12-17 08:26",
+   "title": "国外团队 Loyal AI 刚刚开源了阿里 Qwen3.8-27B 的极限压缩版 Loyal 6GB。原版 53.8GB 的模型权重被直接压到了 6.16GB，体积缩小近 9 倍，但六项核心测试的成绩",
+   "cluster": "A",
+   "disposition": "included",
+   "report": "2026-12-31-loyal-6gb"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d068e47b0a4c06be8be77d5105": {
+   "message_id": "om_x100b7d068e47b0a4c06be8be77d5105",
+   "create_time": "2026-12-17 08:25",
+   "title": "前智谱COO张帆：别傻努力，这才是机会！",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d14a95064e0c13bf70da554369": {
+   "message_id": "om_x100b7d14a95064e0c13bf70da554369",
+   "create_time": "2026-12-16 12:07",
+   "title": "索尼都想不到！竟然把安卓电视搬进PS5，能看近13000个频道",
+   "cluster": "C",
+   "disposition": "excluded",
+   "reason": "阶段2 全文=卡片正文，无 GitHub 项目链接"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d2b4f4fd968c3cc6cfdb7b6403": {
+   "message_id": "om_x100b7d2b4f4fd968c3cc6cfdb7b6403",
+   "create_time": "2026-12-16 09:57",
+   "title": "AI已经钻进设计院了:5个落地场景！AI已经钻进设计院了:5个落地场景院里还在开会讨论AI，我说点具体的:2026年真跑出来的5个场景。1选线以前比3个方案，现在能算上百个。地形、地质、拆迁、造价一起",
+   "cluster": "A",
+   "disposition": "excluded",
+   "reason": "行业经验帖（设计院场景），无 GitHub 项目"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c8f68f0a8dff0a34d0588db4": {
+   "message_id": "om_x100b7c7c8f68f0a8dff0a34d0588db4",
+   "create_time": "2026-12-30 12:44",
+   "title": "2026年12月25日，硅谷投资人纳瓦尔发了条推文，爆了。全文没几行字，标题是个自造词：The Appocalypse。把App和大毁灭（Apocalypse）拼在一起，意思很直白——属于App的末日",
+   "cluster": "prev",
+   "disposition": "info_local",
+   "reason": "资讯/观点帖，留本机 info/（不上传）"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d3b0110a4c104893ab48fd7a": {
+   "message_id": "om_x100b7c7d3b0110a4c104893ab48fd7a",
+   "create_time": "2026-12-30 13:32",
+   "title": "AI 一年顶三年！大佬预判：未来两年，普通人的差距不是会不会用 AI",
+   "cluster": "prev",
+   "disposition": "info_local",
+   "reason": "资讯/观点帖，留本机 info/（不上传）"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c99cf10a0c29182be35e8f90": {
+   "message_id": "om_x100b7c7c99cf10a0c29182be35e8f90",
+   "create_time": "2026-12-30 12:49",
+   "title": "Windows7回来了，底层是Linux，免费系统让老电脑重获新生",
+   "cluster": "prev",
+   "disposition": "info_local",
+   "reason": "资讯/观点帖，留本机 info/（不上传）"
+  },
+  "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d278ac4a0c2c64dd60606833": {
+   "message_id": "om_x100b7c7d278ac4a0c2c64dd60606833",
+   "create_time": "2026-12-30 13:28",
+   "title": "微软 CEO 年终长文：给活在当下的人，一个 AI 黄金时代",
+   "cluster": "prev",
+   "disposition": "info_local",
+   "reason": "资讯/观点帖，留本机 info/（不上传）"
+  }
+ }
+}
