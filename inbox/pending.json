@@ -1,17 +1,8 @@
 {
   "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
-  "already_in_index": 1,
-  "pending_count": 19,
+  "already_in_index": 2,
+  "pending_count": 18,
   "pending": [
-    {
-      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62ec453ca0c10a431c4109259",
-      "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
-      "message_id": "om_x100b7c62ec453ca0c10a431c4109259",
-      "create_time": "2026-12-31 04:31",
-      "title": "GitHub优秀开源项目LightRAG：查资料不用翻全库",
-      "snippet": "LightRAG 是一个开源的知识库问答工具，香港大学数据智能实验室团队做的。说人话：你把公司手册、合同、论文这些文档喂给它，它先把文档里的人、公司、产品和它们之间的关系整理成一张网，之后你提问，它顺着这张网找相关内容，再让大模型组织成答案。给谁用？",
-      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_751e8b3cda8845eb6b4d948f110975f6&position=157"
-    },
     {
       "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c677a79d8a0df3ce8abdd5d8ab",
       "chat_id": "oc_751e8b3cda8845eb6b4d948f110975f6",
