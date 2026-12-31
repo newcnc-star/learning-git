@@ -121,6 +121,9 @@ def main():
         if rc != 0:
             print("APPROVE BLOCKED: push failed"); return rc
 
+    # one-shot projection into local Obsidian reading room (no daemon)
+    run([sys.executable, "pipeline/sync_obsidian.py"])
+
     print("APPROVE OK: %d report(s) shipped" % len(ok))
     return 0
 
