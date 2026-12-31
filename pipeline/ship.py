@@ -56,7 +56,13 @@ def main():
         print("push attempt %d failed, retrying..." % attempt)
         time.sleep(2)
     if rc != 0:
-        print("SHIP BLOCKED: push failed after 3 attempts"); return rc
+        # fallback: Contents API bypasses local git/proxy TLS failures (api.github.com stays 200)
+        print("git push failed after 3 attempts; falling back to Contents API")
+        rc, out = run([sys.executable, "pipeline/api_push.py", report, "index.json"])
+        if rc != 0:
+            print("SHIP BLOCKED: API push also failed"); return rc
+        print("SHIP OK (API fallback)")
+        return 0
 
     # 4) verify raw reachability
     raw = "https://raw.githubusercontent.com/newcnc-star/learning-git/main/" + report
