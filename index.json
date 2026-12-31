@@ -5,6 +5,30 @@
   "protocol": "README.md",
   "entries": [
     {
+      "id": "2026-12-31-bitnet-1bit",
+      "title": "微软 bitnet.cpp：MIT 开源 1-bit 推理框架，x86 最高 6.17×、能耗降 82.2%、单 CPU 跑 100B",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/microsoft/BitNet",
+      "source_layer": "一手 GitHub README 全文 + 仓库元数据 API + 微软官方研究页逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7dd00ff958a0c2a916bdfed696f",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "6.17×、82.2%、单 CPU 100B、MIT、星标（实时 43,224，卡片 42,599 为浮动）全部属实；但卡片「普通 CPU 断网跑大模型」隐去三处硬边界——性能基准为 dummy 模型研究用途、100B 单 CPU 仅 5–7 tok/s（人类阅读速度非生产速度）、须 clang≥18 编译且模型须 1.58-bit 专用权重而非任意大模型",
+      "tags": [
+        "本地推理",
+        "1-bit",
+        "BitNet",
+        "CPU推理",
+        "极限压缩",
+        "MIT"
+      ],
+      "repos": [
+        "https://github.com/microsoft/BitNet"
+      ],
+      "report_path": "reports/2026-12-31-bitnet-1bit.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-bitnet-1bit.md"
+    },
+    {
       "id": "2026-12-31-dsh-five-skills",
       "title": "第一次用DSH先装这五个skill：archify、MemOS、PPT-Design-Skill、BrowserSkill、vox-director",
       "date": "2026-12-31",
@@ -31,6 +55,30 @@
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-dsh-five-skills.md"
     },
     {
+      "id": "2026-12-31-h3-ncnn-vulkan",
+      "title": "离谱！4GB 内存 + 6GB 显存本机跑非量化 MiniMax H3（nihui/h3-ncnn-vulkan）",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "source_layer": "一手项目 README 全文 + GitHub API 元数据 + 官方模型发布页逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c510d22a0a4b2bb9229ef1948b",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "「4GB 内存 + 6GB 显存跑非量化 BF16 MiniMax H3」在最低档位属实；README 官方基准正是在 RTX3060 + 14GiB 内存预算下实测，主力机 3060 12G + 64G 可覆盖除 1920×1088/243帧(17408 MiB)外全部档位、含官方基准配置，故对主力机具备部署条件（非「本机跑不了」）。真正共同硬门槛是 128GB(T2VA)/206GB(全套) 权重 + 几十 GiB 固态分页目录，以及默认 50 步的速度代价；权重为 MiniMax H3 Community License 而非 Apache-2.0",
+      "tags": [
+        "本地推理",
+        "ncnn",
+        "Vulkan",
+        "MiniMax-H3",
+        "音视频同生成",
+        "部署技术帖"
+      ],
+      "repos": [
+        "https://github.com/nihui/h3-ncnn-vulkan"
+      ],
+      "report_path": "reports/2026-12-31-h3-ncnn-vulkan.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-h3-ncnn-vulkan.md"
+    },
+    {
       "id": "2026-12-31-lightrag",
       "title": "GitHub优秀开源项目LightRAG：查资料不用翻全库",
       "date": "2026-12-31",
@@ -51,6 +99,78 @@
       ],
       "report_path": "reports/2026-12-31-lightrag.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-lightrag.md"
+    },
+    {
+      "id": "2026-12-31-loyal-6gb",
+      "title": "Loyal 6GB：53.8GB 三值化压到 6.16GB，六项助手基准反超满血 Qwen3.8-27B",
+      "date": "2026-12-31",
+      "source_url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "source_layer": "一手 HuggingFace 模型卡全文 + 第三方实测逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d068be700a4c4a049c79217653",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "53.8GB→6.16GB（8.7×）、六项基准反超、262K 上下文、Apache-2.0 全部属实；但卡片「连独显都不强制、CPU+内存就能跑、8GB 显卡全塞进显存」混淆了文件大小与运行显存——须打补丁编译 llama.cpp，第三方实测 48GB GPU 上运行时吃掉 >23GB VRAM（激活/KV cache），6.16GB 只是权重文件体积",
+      "tags": [
+        "本地推理",
+        "三值化",
+        "Loyal-6GB",
+        "Qwen3.8-27B",
+        "极限压缩",
+        "llama.cpp"
+      ],
+      "repos": [
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      "report_path": "reports/2026-12-31-loyal-6gb.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-loyal-6gb.md"
+    },
+    {
+      "id": "2026-12-31-muse-glimmer-1-5",
+      "title": "Meta Muse Glimmer 1.5 30B：Apache-2.0 本地智能体模型，4-bit 约 16–19GB，24GB 显存起步",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/meta-models/muse-inference",
+      "source_layer": "一手 Meta 官方研究博客 + 一手 GitHub README 全文 + 第三方独立评测逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c725e313ca8c2c9f9e59505a53",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "30B 稠密多模态、Apache-2.0、1M 上下文、4-bit 约 16–19GB 属实；但卡片「8G–32G 显卡榨干显存提速」与官方 4-bit 全量入显存需 24GB 显存（RTX4090 / 7900XTX / Arc Pro B60、32GB Mac）冲突——8G/12G/16G 卡（含主力机 3060 12G）需靠 Strata 等引擎 RAM/SSD 流式另跑，非 muse-inference 原生支持；且「榜单 71 分」未定位到一手榜单",
+      "tags": [
+        "本地推理",
+        "Muse-Glimmer-1.5",
+        "Meta",
+        "Apache-2.0",
+        "智能体模型",
+        "4-bit"
+      ],
+      "repos": [
+        "https://github.com/meta-models/muse-inference"
+      ],
+      "report_path": "reports/2026-12-31-muse-glimmer-1-5.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-muse-glimmer-1-5.md"
+    },
+    {
+      "id": "2026-12-31-neutrino-2",
+      "title": "Neutrino-2：26.4B 压到 4.8GB，M5 MacBook Air 16GB 跑 102 tok/s；GPQA-Diamond 掉 6.8 分、社区许可",
+      "date": "2026-12-31",
+      "source_url": "https://www.163.com/dy/article/LF5TI8J70531PW97.html",
+      "source_layer": "一手媒体报道全文 + Fermion Research 官方自测数据转述 + 第三方交叉核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c02f18678b4defee5174c128bb",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "4.8GB/26.4B/102.1 tok/s/MMLU-Pro 82.2%/保留 98.8% 属 Fermion Research 自报；但卡片「4.8GB 打赢 681.5GB」是挑单个基准的选择性表述，GPQA-Diamond 从 85.6% 掉到 78.8%、早期用户报 Agent 任务无限循环、Fermion-KV 工具仅二进制未开源、社区许可非 Apache，且全部数字无第三方独立复核",
+      "tags": [
+        "本地推理",
+        "Neutrino-2",
+        "极限压缩",
+        "Inkling-2-Mini",
+        "投机解码",
+        "社区许可"
+      ],
+      "repos": [
+        "https://github.com/unslothai/unsloth"
+      ],
+      "report_path": "reports/2026-12-31-neutrino-2.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-neutrino-2.md"
     },
     {
       "id": "2026-12-31-pathguided-workhorses",
@@ -74,6 +194,54 @@
       ],
       "report_path": "reports/2026-12-31-pathguided-workhorses.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-pathguided-workhorses.md"
+    },
+    {
+      "id": "2026-12-31-qwen4-35b-a3b-local",
+      "title": "Qwen4-35B-A3B 消费级部署：Apache-2.0、3B 激活/1M 上下文，Unsloth UD3.5 15.7GB 保 95.06%",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_layer": "一手开源项目文档全文 + 官方发布核验 + 第三方技术媒体逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d8309906ca4de23918f6ecb026",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "Qwen4-35B-A3B（Apache-2.0、35B 总参/3B 激活、1M 上下文）与 Unsloth UD3.5 量化（15.7GB 保 95.06%）属实；但卡片「3060 12G 满血版 120K 每秒 120 token」「X99+3060 跑 63.4 t/s」均为视频实测口径、无一手基准可逐字复核，且 120 tok/s 与官方 4-bit 在 16–24GB 区间的速度量级不符，须按具体引擎/量化档自测",
+      "tags": [
+        "本地推理",
+        "Qwen4-35B-A3B",
+        "Unsloth",
+        "动态量化",
+        "消费级部署",
+        "Apache-2.0"
+      ],
+      "repos": [
+        "https://github.com/unslothai/unsloth"
+      ],
+      "report_path": "reports/2026-12-31-qwen4-35b-a3b-local.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-qwen4-35b-a3b-local.md"
+    },
+    {
+      "id": "2026-12-31-strata-0239-deepseek-v41",
+      "title": "12G 3060 跑 DeepSeek-V4.1-Flash-1214：Strata 0.2.39 官方 4.1→24.3–31.7 tok/s（6.0×–7.8×）",
+      "date": "2026-12-31",
+      "source_url": "https://www.stratat.com/en/releases/v0.2.39",
+      "source_layer": "一手官方发布说明全文 + 一手 GitHub README 全文 + 第三方技术媒体逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7d839508f888dfa6a99be987d05",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "RTX3060 12GB 跑 DeepSeek-V4.1-Flash-1214 从 4.1 涨到 24.3–31.7 tok/s（6.0×–7.8×）属官方实测，但数字来自 Strata 0.2.39 自报「零手动设置、100% 无损」基准，且靠 1.25 bpw 极限量化 + 8B 激活/16B decode 的 MoE + 系统 RAM/SSD 流式（96.71 GiB 权重、103 GiB Engram 表）——不是把 763B 全塞进 12G 显存；另有 1 小时后 0.2.40 热修下载 bug",
+      "tags": [
+        "本地推理",
+        "Strata",
+        "DeepSeek-V4.1-Flash-1214",
+        "低显存",
+        "消费级部署",
+        "流式加载"
+      ],
+      "repos": [
+        "https://github.com/Niko1221/Strata"
+      ],
+      "report_path": "reports/2026-12-31-strata-0239-deepseek-v41.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-strata-0239-deepseek-v41.md"
     },
     {
       "id": "2026-12-31-toutiao-muse-video",
