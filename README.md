@@ -10,8 +10,8 @@
 
 ## 目录约定
 - `reports/*.md`：一份报告一个文件，必须带 YAML frontmatter（见下）
-- `index.json`：由 GitHub Actions 从 frontmatter 自动生成，勿手改
-- `.github/workflows/rebuild-index.yml`：push 到 main 或手动触发时自动重建索引
+- `index.json`：由 `rebuild_index.py` 从 frontmatter 自动生成，勿手改
+- `rebuild_index.py`：新增/修改报告后运行 `python3 rebuild_index.py`，连同报告一起提交即可
 
 ## 新增报告协议（给其他机器的 Agent）
 1. 在 `reports/` 新建 `<YYYY-MM-DD>-<slug>.md`，首部写：
@@ -28,7 +28,8 @@
    ---
    ```
 2. 正文至少含：源清单（URL+日期+来源层）、块库（一手原文+位置）、版本表、分析卡（真问题/机制/边界/事实vs观点/反例/置信度）、三态结论（KNOWN/ADAPTED/SELF-DESIGNED/UNVERIFIED）。
-3. 提交到 `main`。Actions 自动重建 `index.json`，其他机器下一次读取即得最新成果。
+3. 运行 `python3 rebuild_index.py` 重建 `index.json`，把报告与 `index.json` 一起提交到 `main`。其他机器下一次读取即得最新成果。
+   （若需 GitHub Actions 在 push 时自动重建，需给推送凭证补 `workflow` scope 后添加 `.github/workflows/rebuild-index.yml`，脚本已备好于本地工作区，本账号当前 PAT 无该 scope。）
 4. 严禁编造来源 URL、哈希或实测结果；未核实的写 `UNVERIFIED` 并说明缺口。
 
 ## 当前清单
