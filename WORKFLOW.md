@@ -5,6 +5,11 @@
 ## 触发条件
 老大在飞书群「山东瑞吉建筑装饰设计有限公司」转发卡片，或直接说「把飞书这篇核实入库」。
 
+## 入库范围（硬判据，2026-12-31 老大明确）
+**只收「其他 Agent 可直接复用的技术资产」**：带 GitHub 仓库链接 / 具体项目的工具、应用、Agent Skills、工作流、本地大模型部署方案等。
+- 资讯、观点、长文、新闻、纯学习帖：**不上传 GitHub**，核实后只存仓库外本机 `../info/` 自己看，不进 `staging/`、不进 `index.json`。
+- 机器闸门 `verify.py` 强制 `asset_class: reusable` + 正文至少一个 `https://github.com/<owner>/<repo>` 项目链接；资讯帖无法混入。
+
 ## 两层独立闸门（Swiss Cheese / GitHub required checks + required reviews）
 Align Anthropic《Demystifying evals for AI agents》：code-based grader（机器全量）+ human grader（人工过目）叠加，缺一不可；「do not take eval scores at face value until someone reads the transcripts」= `[PASS]` 不等于可入库。
 
@@ -17,8 +22,9 @@ Align Anthropic《Demystifying evals for AI agents》：code-based grader（机�
    - 从卡片标题/摘要定位一手源（GitHub README、arXiv 论文、官方文档）
    - **亲自抓全文逐字读透**，严禁拿搜索摘要/印象推理
    - 按五件套写 `staging/<YYYY-MM-DD>-<slug>.md`（**不进 `reports/`、不推 main**）：源清单(URL+日期+来源层) / 块库(一手原文+位置) / 版本表 / 分析卡(真问题·机制·边界·事实vs观点·反例·置信度) / 三态结论(KNOWN·ADAPTED·SELF-DESIGNED·UNVERIFIED)
-   - frontmatter 必填：`id,title,date,source_url,source_layer,origin,status,key_finding,tags`
-   - `status` ∈ `VERIFIED | VERIFIED_WITH_CORRECTION | UNVERIFIED`；编造来源一律禁止，未核实写 `UNVERIFIED`
+   - frontmatter 必填：`id,title,date,source_url,source_layer,origin,asset_class,status,key_finding,tags`；`asset_class: reusable`
+   - 正文须含 ≥1 个 `https://github.com/<owner>/<repo>` 项目链接；`status` ∈ `VERIFIED | VERIFIED_WITH_CORRECTION | UNVERIFIED`；编造来源一律禁止，未核实写 `UNVERIFIED`
+   - **分流**：若核实后判定为资讯/观点/无具体项目 → 移到仓库外 `../info/`，不写进本库
 3. **闸门 1 · 机器（code-based）**：`python3 verify.py --staging` + `python3 pipeline/review.py`
    - 对 `staging/` 全量批过，fail-closed，挡空壳/缺一手源/缺三态
    - `review.py` 生成 `staging/review.md` 一页待审清单（每条：id / 一句话结论 / 纠错或UNVERIFIED / 一手源）
@@ -31,7 +37,7 @@ Align Anthropic《Demystifying evals for AI agents》：code-based grader（机�
 6. **消费**：其他机器 Agent 读 `https://raw.githubusercontent.com/newcnc-star/learning-git/main/index.json`
 
 ## 闸门判据（两层独立，非人工清单）
-- 机器层 `verify.py --staging`：frontmatter 8 字段齐全、status 合法、date 格式、正文含一手源 http(s) URL 与源清单、≥2 个三态结论标记（防空壳）
+- 机器层 `verify.py --staging`：frontmatter 10 字段齐全（含 `asset_class: reusable`）、status 合法、date 格式、正文含一手源 http(s) URL 与源清单、≥1 个 GitHub 项目链接、≥2 个三态结论标记（防空壳/资讯帖）
 - 机器层 `verify.py`（全库）：index.json 与 reports/*.md 条目数、路径、raw_url 一致
 - 人工层 `approve.py`：必须有 `staging/review.md` 且至少一条 `[x]`；无 `[x]` / `[x]` 指向不存在草稿 / 草稿机器闸门不过 → fail-closed exit 1
 - 负例实测：空壳报告 BLOCK（3 条）、index 不同步 BLOCK（2 条）、未勾 `[x]` 零入库，均 exit 1
