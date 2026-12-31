@@ -16,8 +16,12 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-REQUIRED = ["id", "title", "date", "source_url", "source_layer", "status", "key_finding", "tags"]
+REQUIRED = ["id", "title", "date", "source_url", "source_layer", "origin", "asset_class", "status", "key_finding", "tags"]
 VALID_STATUS = {"VERIFIED", "VERIFIED_WITH_CORRECTION", "UNVERIFIED"}
+# Only reusable technical assets (tools / apps / skills / workflows / local-LLM deploy)
+# are allowed into this repo. News/opinion posts stay local in ../info/ and never ship.
+VALID_ASSET_CLASS = {"reusable"}
+GITHUB_REPO = re.compile(r"https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 TRI_STATES = ["KNOWN", "ADAPTED", "SELF-DESIGNED", "UNVERIFIED"]
 
 
@@ -44,10 +48,14 @@ def check_report(p):
         errs.append("missing frontmatter fields: " + ", ".join(missing))
     if fm.get("status") and fm["status"] not in VALID_STATUS:
         errs.append("invalid status: %s" % fm["status"])
+    if fm.get("asset_class") not in VALID_ASSET_CLASS:
+        errs.append("not a reusable technical asset (asset_class must be 'reusable'; news/opinion posts stay in ../info/)")
     body = text[m.end():]
     urls = re.findall(r"https?://[^\s)\]>\"'，。；]+", body)
     if len(urls) < 1:
         errs.append("no source URL in body")
+    if not GITHUB_REPO.search(body):
+        errs.append("no GitHub project repo link in body (reusable asset must point to concrete project(s))")
     if "源清单" not in body and "源" not in body:
         errs.append("no source-list section")
     states = [s for s in TRI_STATES if s in body]
