@@ -1,6 +1,13 @@
 # WORKFLOW：飞书丢一篇 → 自动核实入库过闸
 
-固化于 2026-12-31，对齐 Anthropic《Building effective agents》《How we built our multi-agent research system》与 Manus《Context Engineering》。**一次性事件触发，无常驻守护、无轮询重拉**（遵守本机铁律）。
+固化于 2026-12-31，对齐 PRISMA 2020（systematic review 筛选金标准）、Anthropic《Building effective agents》《How we built our multi-agent research system》与 Manus《Context Engineering》。**一次性事件触发，无常驻守护、无轮询重拉**（遵守本机铁律）。
+
+## 两段式筛选铁律（批量多张卡片，对齐 PRISMA 2020）
+> 一手源：PRISMA 2020 详解（PMC8005925）item 8「Study selection is typically a multi-stage process in which potentially eligible studies are first identified from screening titles and abstracts, then assessed through full text review」；item 16b「Cite studies that might appear to meet the inclusion criteria, but which were excluded, and explain why they were excluded」；item 23c 引 Gartlehner 2020「single abstract screening misses up to 13% of relevant studies」。Manus《Context Engineering》：「overly aggressive compression inevitably leads to information loss… any irreversible compression carries risk」，压缩须可恢复（URL/路径保留）。
+
+- **阶段1 · 摘要初筛（纲举目张，仅分类排序，禁止判定）**：按标题/卡片摘要去重、分簇、排优先级，产出 `inbox/_triage.json` + `inbox/history_triage.md`。**绝不据此排除、判 reusable/info 或写分析结论**；分类标签 ≠ 资格判定。
+- **阶段2 · 全文逐篇资格评估**：逐篇抓一手全文逐字读透 → 落块库（≥2 条「原文」逐字引文 + 位置 + 回源命中）→ **全文到手后才做分析与判定**、记录排除理由。禁止拿摘要/上下文提要展开推理。
+- **留痕**：PRISMA flow 账本 `identified → abstract-screened → fulltext-retrieved → excluded(逐条理由) → included`。
 
 ## 触发条件
 老大在飞书群「山东瑞吉建筑装饰设计有限公司」转发卡片，或直接说「把飞书这篇核实入库」。
@@ -40,7 +47,7 @@ Align Anthropic《Demystifying evals for AI agents》：code-based grader（机�
 6. **消费**：其他机器 Agent 读 `https://raw.githubusercontent.com/newcnc-star/learning-git/main/index.json`
 
 ## 闸门判据（两层独立，非人工清单）
-- 机器层 `verify.py --staging`：frontmatter 10 字段齐全（含 `asset_class: reusable`）、status 合法、date 格式、正文含一手源 http(s) URL 与源清单、≥1 个 GitHub 项目链接、≥2 个三态结论标记（防空壳/资讯帖）
+- 机器层 `verify.py --staging`：frontmatter 10 字段齐全（含 `asset_class: reusable`）、status 合法、date 格式、正文含一手源 http(s) URL 与源清单、≥1 个 GitHub 项目链接、≥2 个三态结论标记（防空壳/资讯帖）；**全文硬闸：含「块库」+ ≥2 条「原文」逐字引文 + `source_layer` 含「一手/逐字/全文」**（防拿摘要/上下文提要拼报告，对齐 PRISMA item 8）
 - 机器层 `verify.py`（全库）：index.json 与 reports/*.md 条目数、路径、raw_url 一致
 - 人工层 `approve.py`：必须有 `staging/review.md` 且至少一条 `[x]`；无 `[x]` / `[x]` 指向不存在草稿 / 草稿机器闸门不过 → fail-closed exit 1
 - 负例实测：空壳报告 BLOCK（3 条）、index 不同步 BLOCK（2 条）、未勾 `[x]` 零入库，均 exit 1
