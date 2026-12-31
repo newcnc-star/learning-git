@@ -46,6 +46,7 @@ python3 pipeline/ship.py reports/<date>-<slug>.md  # 3. 过闸→重建索引→
 
 ## 失败留痕（不删证据）
 - 新建仓库 / 推 workflow 文件：PAT 与 GitHub 集成无 `workflow` scope（403），改用脚本触发
+- 本机 git 走代理偶发 502 / TLS -110：push 带 3 次重试；持续失败改用 GitHub Contents API 直推文件（详见 WORKFLOW.md）
 - Agent Mail：未开通（`not_bound`），邮箱通道待开通
 
 ## 当前清单
