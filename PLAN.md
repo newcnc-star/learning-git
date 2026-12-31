@@ -18,13 +18,25 @@
 
 ## 2. 已核实锚点（起头可直接用，勿重复核）
 
-`index.json` 5 份 + `staging/2026-12-31-h3-ncnn-vulkan.md`（待审）均为**一手全文逐字核实**，各机器可直接 `raw` 读取，不必重抓：
+`index.json` **24 份**（2026-12-31 全量核实后）均为**一手全文逐字核实**，各机器可直接 `raw` 读取，不必重抓。原始 5 份 + 本轮 A 类 7 簇 19 份新增：
+
+**原始 5 份**
 - `toutiao-muse-video`：Muse Video 2 单条最长 30 秒（卡片「10 秒硬上限」已过时），须在提示词写明时长
 - `lightrag`：图谱+问答属实，团队为 HKUDS 数据科学实验室；每文本块一次 LLM 抽取，成本高于传统 RAG
 - `pathguided-workhorses`：77.4%→97.6% 属实但为未同行评审预印本、私有 28 任务、对照组裸跑，14/503 组被改坏
 - `dsh-five-skills`：装的顺序比名单重要；4 个一手 README 的硬门槛已列，vox-director 未定位到一手源
 - `twelve-open-repos`：12 仓库真实，星标合计 210976 自洽，协议与 GPU 门槛已核清
-- `h3-ncnn-vulkan`（staging）：磁盘权重流式加载 + 分块 VAE + BF16/FP32 + Vulkan 跨厂商；128GB/206GB 权重 + 几十 GiB 固态分页；许可为 MiniMax H3 Community License 非 Apache
+
+**本轮新增 19 份（A 类 7 簇逐篇全文核实）**
+- 簇1 低显存本地部署：`strata-0239-deepseek-v41`（RAM/SSD 流式非塞显存）、`loyal-6gb`（6.16GB 是权重体积≠运行显存）、`bitnet-1bit`（dummy 基准/100B 仅 5-7 tok/s）、`muse-glimmer-1-5`（官方 4-bit 需 24GB）、`neutrino-2`（自报/挑单项）、`qwen4-35b-a3b-local`（视频卡速度 UNVERIFIED）、`h3-ncnn-vulkan`（磁盘流式+128/206GB 权重+Community License）
+- 簇2 GitHub 盘点：`gbrain`（94.4% 是研究原型非发布版，发布版 69.4%）、`humanizer-skill`（仅英文/会补新事实）、`paseo`（NOASSERTION 协议/自带 agent 凭据）
+- 簇3 WorkBuddy 集成：`openmotion`（默认云端 MCP+OAuth，非纯本地）
+- 簇4 Harness 生态：`dsh-image-gen`（订阅免 Key 非免费，版本已至 v0.16.1）、`alma`（「谁下岗」为网友观点）
+- 簇5 视频/图像：`editroom`（仅 macOS 14+ Apple silicon）、`openfilm`（film.html+CSS，skill 需 Node 22.2+/ffmpeg）、`comfyui-050`（卡片「Glomer1.530B/头机解码」证伪）
+- 簇6 其它项目：`localai`（无 GPU 仅小模型）、`neo-omni`（须 BF16 CUDA GPU，NOASSERTION）
+- 簇7 知识库/情报：`horizon`（LLM/Apify 有成本，部署勿加看门狗）
+
+B/C 类 57 张正文 0 个 GitHub 项目链接，按 reusable 硬判据留本机 `info/` 不上传；逐篇覆盖与排除理由见 `inbox/history_triage.md`。
 
 ## 3. 120 张历史卡片的纲举目张（阶段1 摘要初筛，仅分类排序，不判定）
 
