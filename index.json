@@ -221,6 +221,31 @@
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-neutrino-2.md"
     },
     {
+      "id": "2026-12-31-openmotion",
+      "title": "OpenMotion 把参考视频重建成可编辑动效，支持接 WorkBuddy / Claude Code / Codex",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/nexu-io/openmotion",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7df82dfc9cacddbd4296380d556",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "nexu-io/openmotion 21851 星、Apache-2.0、把参考视频重建成可编辑 HTML 动效并导出 MP4、支持接 WorkBuddy/Claude Code/Codex 属实；但卡片「一句话剪视频」隐去三条硬边界——① 默认连接路径是云端 OpenDesign Cloud MCP + OAuth 2.1（BYOK 自带 API key），非纯本地；② 本地自托管需 Node.js 22.18+/26.11.1 + Git LFS + 自定义部署，纯源码 clone 体积含媒体；③ 机制是把参考视频「重建成」HTML/CSS/JS 场景再渲染 MP4，不是对原视频直接剪辑；另 README 明确 WorkBuddy 是受支持 agent 之一，卡片「接到 WorkBuddy」属实",
+      "tags": [
+        "视频动效",
+        "OpenMotion",
+        "WorkBuddy",
+        "MCP",
+        "Agent Skill",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/nexu-io/openmotion",
+        "https://github.com/nexu-io/openmotion.git"
+      ],
+      "report_path": "reports/2026-12-31-openmotion.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-openmotion.md"
+    },
+    {
       "id": "2026-12-31-paseo",
       "title": "Paseo 把 Claude Code / Codex / Copilot 等多种 coding agent 收进一个窗口并支持交接",
       "date": "2026-12-31",
