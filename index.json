@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "repo": "newcnc-star/learning-git",
+  "generated_by": ".github/workflows/rebuild-index.yml",
+  "protocol": "README.md",
+  "entries": [
+    {
+      "id": "2026-12-31-toutiao-muse-video",
+      "title": "给你的 Muse 装上这 3 个视频创作神器，豆包和workbuddy也适用",
+      "date": "2026-12-31",
+      "source_url": "https://www.toutiao.com/article/7725006141985423922/",
+      "source_layer": "一手文章全文 + 三个一手 GitHub 源逐字核实",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "文中「单段10秒硬上限」已过时；Muse Video 2 单条最长30秒，须在提示词写明时长，否则默认10秒并压缩节拍",
+      "tags": ["AI视频", "Agent-Skills", "Muse-Video", "Remotion", "去AI味"],
+      "report_path": "reports/2026-12-31-toutiao-muse-video.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-toutiao-muse-video.md"
+    }
+  ]
+}
