@@ -591,6 +591,62 @@
       ],
       "report_path": "reports/2026-12-31-twelve-open-repos.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-twelve-open-repos.md"
+    },
+    {
+      "id": "2027-01-01-deerflow",
+      "title": "字节跳动 DeerFlow 2.0：MIT 开源 super agent harness（LangGraph+LangChain、沙箱/记忆/子智能体，8.8 万星）",
+      "date": "2027-01-01",
+      "source_url": "https://github.com/bytedance/deer-flow",
+      "source_layer": "一手 GitHub README 全文（195 行）+ 仓库元数据 API 逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c766b56a0a0c169ce620278c1d",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "DeerFlow 确为字节跳动开源、MIT、88,177 星（卡片「8.68 万」为旧快照）；但 README 自述是「super agent harness」（编排子智能体/记忆/沙箱），非卡片所称「超级 AI 员工系统」；2.0 是彻底重写（与 v1 不共享代码，v1 才是 Deep Research），需 Python 3.12+ / Node 22+ / Docker，卡片「和 Muse 结合自动组团队」无一手依据标 UNVERIFIED",
+      "tags": [
+        "Agent",
+        "DeerFlow",
+        "字节跳动",
+        "super-agent-harness",
+        "LangGraph",
+        "MIT",
+        "多智能体"
+      ],
+      "repos": [
+        "https://github.com/bytedance/deer-flow"
+      ],
+      "report_path": "reports/2027-01-01-deerflow.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2027-01-01-deerflow.md"
+    },
+    {
+      "id": "2027-01-01-muse-seven-skills",
+      "title": "给 Muse 装 7 个开源外挂：Agent-Reach 13.2 万星、Baoyu Skills 2.9 万星、Remotion Skills、muse-xkit 等 7 仓库逐字核实",
+      "date": "2027-01-01",
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "source_layer": "一手 GitHub README 全文（7 份）+ 仓库元数据 API 逐字核实",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c70240064a4c0d223c226bac6d",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "卡片只给标题、7 个项目清单在图片里，取出图片并从原帖（X @Tanghulu188）拿到 7 个仓库：Agent-Reach(131722★ MIT)、muse-xkit(902★ MIT)、lieflat-less-ai-tone(11780★ NOASSERTION)、baoyu-skills(28877★ MIT)、muse-video-prompt-skill(1309★ MIT)、remotion-dev/skills(10699★ NOASSERTION)、muse-active-learning(908★ MIT)；7 个仓库全部真实可访问，其中 2 个未声明标准许可（NOASSERTION）不能当 MIT 用，baoyu-skills 官方明说「只装需要的，全装会给 Agent 加 context 负担」",
+      "tags": [
+        "Agent-Skills",
+        "Muse",
+        "自媒体",
+        "Agent-Reach",
+        "baoyu-skills",
+        "Remotion",
+        "去AI味"
+      ],
+      "repos": [
+        "https://github.com/JimLiu/baoyu-skills",
+        "https://github.com/Jonnyhlkw/muse-xkit",
+        "https://github.com/Panniantong/Agent-Reach",
+        "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
+        "https://github.com/masonmosen/muse-video-prompt-skill",
+        "https://github.com/remotion-dev/skills",
+        "https://github.com/shuo4476-ship-it/muse-active-learning"
+      ],
+      "report_path": "reports/2027-01-01-muse-seven-skills.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2027-01-01-muse-seven-skills.md"
     }
   ]
 }
