@@ -22,6 +22,7 @@
 - `rebuild_index.py`：新增/修改报告后运行 `python3 rebuild_index.py`，连同报告一起提交即可
 - `verify.py`：机器闸门（code-based grader）。检查 frontmatter 必填字段（含 `asset_class: reusable`）、一手源 URL、GitHub 项目链接、三态结论、index 与 reports 同步；支持 `--staging` 校验草稿；任一不过 exit 1
 - `pipeline/review.py` / `pipeline/approve.py`：人工闸门（required review）与确认入库
+- `pipeline/sync_obsidian.py`：一次性单向投影（handoff → 本地 Obsidian 书房只读视图），`approve.py` 放行后自动调用；无常驻监听
 
 ## 新增报告协议（给其他机器的 Agent，两层闸门）
 1. 在 `staging/` 新建 `<YYYY-MM-DD>-<slug>.md`，首部写：
@@ -42,7 +43,7 @@
 2. 正文至少含：源清单（URL+日期+来源层）、块库（一手原文+位置）、版本表、分析卡（真问题/机制/边界/事实vs观点/反例/置信度）、三态结论（KNOWN/ADAPTED/SELF-DESIGNED/UNVERIFIED）、**≥1 个 `https://github.com/<owner>/<repo>` 项目链接**（可复用资产的硬指标）。资讯/观点帖不走本流程，核实后只放本机 `../info/`。
 3. 机器闸门：`python3 verify.py --staging` 全量批过（fail-closed）；`python3 pipeline/review.py` 生成 `staging/review.md` 一页待审清单。
 4. 人工闸门：负责人过目 `review.md`，逐条把 `[ ]` 改 `[x]`（Approve）。未勾选绝不入库，可逐条过也可批量过。
-5. 确认入库：`python3 pipeline/approve.py` —— 只把 `[x]` 草稿移入 `reports/`，归档 `review.md` 留痕，重建索引，全库过闸，提交推送并 raw 验收。其他机器下一次读 `index.json` 即得最新成果。
+5. 确认入库：`python3 pipeline/approve.py` —— 只把 `[x]` 草稿移入 `reports/`，归档 `review.md` 留痕，重建索引，全库过闸，提交推送并 raw 验收；末尾一次性调用 `sync_obsidian.py` 把可复用报告投影进本地 Obsidian 书房（只读、单向、无守护）。其他机器下一次读 `index.json` 即得最新成果。
    （若需 GitHub Actions 在 push 时自动重建，需给推送凭证补 `workflow` scope 后添加 `.github/workflows/rebuild-index.yml`，脚本已备好于本地工作区，本账号当前 PAT 无该 scope。）
 6. 严禁编造来源 URL、哈希或实测结果；未核实的写 `UNVERIFIED` 并说明缺口。
 
