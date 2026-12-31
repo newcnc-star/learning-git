@@ -2,6 +2,8 @@
 
 跨机器 Agent 成果交接库。目标：任何一台机器上的 Agent，只要能访问 GitHub，就能读到同一份一手核实报告与机器可读结论，并可按约定回写，形成自动化闭环，不依赖某一台机器的对话上下文。
 
+**分工定位（老大 2026-12-31 定，详见 `PLAN.md`）**：本库产出**分析、调研方案、思路、起头**——纲举目张的分类、已逐字核实的一手锚点、可复用的方法与闸门。各机器按自己的硬件与场景，在此起头上补全成**自己的完整方案**，各自实施、各自验收；本库不替各机器把活干完，也不塞最终结论。
+
 ## 入库范围（硬判据，机器闸门强制）
 **只收「其他 Agent 可直接复用的技术资产」**：带 GitHub 仓库链接 / 具体项目的工具、应用、Agent Skills、工作流、本地大模型部署方案等。
 - 资讯、观点、长文、新闻、纯学习帖：**不上传 GitHub**，核实后只存本机 `../info/` 自己看。
@@ -9,6 +11,7 @@
 - `index.json` 每条附 `repos` 数组，方便其他机器 Agent 直接取用项目地址。
 
 ## 消费方式（任选其一）
+- **起头方案（先读）**：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/PLAN.md` —— 分工边界、120 张历史分类、各机器接手步骤
 - 机器可读总索引：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/index.json`
 - 单份报告：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/<id>.md`
 - GitHub API：`https://api.github.com/repos/newcnc-star/learning-git/contents/reports`
