@@ -55,6 +55,31 @@
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-dsh-five-skills.md"
     },
     {
+      "id": "2026-12-31-gbrain",
+      "title": "GBrain 给多 Agent 共享带引用的 Markdown 记忆（YC 总裁 Garry Tan 自用）",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/garrytan/gbrain",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c3582ba00a4b166c140613a742",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "garrytan/gbrain 3.4万星(实测35069)、MIT、跨 Claude/Codex/Cursor/ChatGPT 共享带引用记忆属实；但卡片隐去三条硬边界——① 官方自报基准里 94.4%(34/36) 是「研究原型 harness 非发布版」，发布版 v0.60.844.0 在 Postgres 上仅 69.4%(25/36)、历史依赖问题仅 38.9%(7/18)、100% 错题源于检索未返回证据且未过时间截断泄露检查；② 默认零密钥是本地 PGLite 关键词+类型图检索，非向量语义检索，hybrid 需 embedding key 或 Postgres+pgvector；③ 需 Bun 1.4.4+，且明确「不在 npm 上」，npm 的 gbrain 包无关",
+      "tags": [
+        "Agent记忆",
+        "MCP",
+        "Markdown",
+        "GBrain",
+        "本地知识库",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/garrytan/gbrain",
+        "https://github.com/garrytan/gbrain-evals"
+      ],
+      "report_path": "reports/2026-12-31-gbrain.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-gbrain.md"
+    },
+    {
       "id": "2026-12-31-h3-ncnn-vulkan",
       "title": "离谱！4GB 内存 + 6GB 显存本机跑非量化 MiniMax H3（nihui/h3-ncnn-vulkan）",
       "date": "2026-12-31",
@@ -77,6 +102,29 @@
       ],
       "report_path": "reports/2026-12-31-h3-ncnn-vulkan.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-h3-ncnn-vulkan.md"
+    },
+    {
+      "id": "2026-12-31-humanizer-skill",
+      "title": "Humanizer 用 26 种写作模式去掉英文稿的 AI 腔",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/blader/humanizer",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c154eecb8acc17564b5863fce5",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "blader/humanizer 约8.47万星(实测86250)、MIT、26 种 AI 写作模式、以 agent skill 形式安装属实；但卡片隐去三条硬边界——① 只针对「AI-sounding English prose」英文散文，中文不适用；② 官方明确警告「can add specific facts that weren't in your draft」，会补原文没有的事实，须人工核对，严格 copyedit 要显式限定只用所供事实；③ Claude Code 插件需 2.1.142+，其余走 npx skills add / gh skill / SKILL.md 复制；「今天涨 3281 星」为单日浮动值，无法从一手源逐字复核",
+      "tags": [
+        "Agent Skill",
+        "写作去AI腔",
+        "humanizer",
+        "英文",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/blader/humanizer"
+      ],
+      "report_path": "reports/2026-12-31-humanizer-skill.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-humanizer-skill.md"
     },
     {
       "id": "2026-12-31-lightrag",
@@ -171,6 +219,30 @@
       ],
       "report_path": "reports/2026-12-31-neutrino-2.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-neutrino-2.md"
+    },
+    {
+      "id": "2026-12-31-paseo",
+      "title": "Paseo 把 Claude Code / Codex / Copilot 等多种 coding agent 收进一个窗口并支持交接",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/getpaseo/paseo",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c73e9406c78c2d60fed8c26342",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "getpaseo/paseo 29491 星(「奔三万」属实)、把 Claude Code/Codex/Copilot 等十余种 agent 收进一个窗口、Claude 规划完交接给 Codex（/paseo-handoff）、桌面+移动端+CLI+MCP 属实；但卡片隐去三条硬边界——① 协议为 NOASSERTION 非标准 MIT/Apache，商用前须逐字核 LICENSE；② 每个 task 用独立 workspace + Git worktree 防覆盖，靠本地 daemon 常驻（「一个人写的」README 未证，且持续贡献者不明）；③ 须自带并配置各 agent CLI 与订阅凭据，模型/订阅费用自理，Paseo 只是编排层不提供模型。另注：Paseo 自带 daemon 属其应用功能，与团队「不要看门狗」铁律不冲突（本机不部署）",
+      "tags": [
+        "多Agent编排",
+        "Paseo",
+        "coding-agent",
+        "worktree",
+        "MCP",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/getpaseo/paseo"
+      ],
+      "report_path": "reports/2026-12-31-paseo.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-paseo.md"
     },
     {
       "id": "2026-12-31-pathguided-workhorses",
