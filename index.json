@@ -11,6 +11,7 @@
       "source_url": "https://github.com/Tencent/BrowserSkill",
       "source_layer": "多个一手 GitHub README 逐字核实（4/5 已逐字读透）",
       "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c6752dd28a0c4e65057ac24d58",
+      "asset_class": "reusable",
       "status": "VERIFIED_WITH_CORRECTION",
       "key_finding": "五个 skill 的「装的顺序比名单更重要」方向对，但四个一手 README 核实出卡片没说的硬门槛：archify 需 Node/联网且画图慢、PPT-Design-Skill 正式交付必须自己过 PNG 视觉检查且 LibreOffice 依赖自理、BrowserSkill 需装本地 daemon+浏览器扩展且工作区在独立 Agent Window、MemOS 跨会话记忆有本地/云两版且 2.0 依赖外部模型；vox-director 未定位到一手源，标 UNVERIFIED",
       "tags": [
@@ -19,6 +20,12 @@
         "BrowserSkill",
         "MemOS",
         "archify"
+      ],
+      "repos": [
+        "https://github.com/MemTensor/MemOS",
+        "https://github.com/Tencent/BrowserSkill",
+        "https://github.com/sunchaokun/PPT-Design-Skill",
+        "https://github.com/tt-a1i/archify"
       ],
       "report_path": "reports/2026-12-31-dsh-five-skills.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-dsh-five-skills.md"
@@ -30,6 +37,7 @@
       "source_url": "https://github.com/HKUDS/LightRAG",
       "source_layer": "一手项目 README + 一手 arXiv 论文逐字核实",
       "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62ec453ca0c10a431c4109259",
+      "asset_class": "reusable",
       "status": "VERIFIED_WITH_CORRECTION",
       "key_finding": "卡片的图谱+问答机制属实，但团队名「数据智能实验室」应为「数据科学实验室(HKUDS)」，且遗漏成本关键项：每个文本块一次 LLM 实体关系抽取，对模型能力与成本要求显著高于传统 RAG",
       "tags": [
@@ -38,27 +46,11 @@
         "开源",
         "LightRAG"
       ],
+      "repos": [
+        "https://github.com/HKUDS/LightRAG"
+      ],
       "report_path": "reports/2026-12-31-lightrag.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-lightrag.md"
-    },
-    {
-      "id": "2026-12-31-nadella-golden-age",
-      "title": "微软 CEO 年终长文：给活在当下的人，一个 AI 黄金时代",
-      "date": "2026-12-31",
-      "source_url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfurpk5623026.shtml",
-      "source_layer": "长文全文中文直译（新浪财经/虎嗅/澎湃多源交叉）+ 一手 X/个人博客出处核实",
-      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7d278ac4a0c2c64dd60606833",
-      "status": "VERIFIED",
-      "key_finding": "文章属实，2026-12-27 纳德拉在个人博客与 X 同步发表《A Golden Age for the Living》，借帕尔默《发明文艺复兴》提五条启示；对咱最值钱的是第三条「把智能供给与控制权分离」——每个 Agent 独立身份、最小权限、可读记录、紧急制动，与我方 verify.py 闸门和「不设看门狗」铁律直接呼应",
-      "tags": [
-        "Nadella",
-        "AI治理",
-        "Agent安全",
-        "紧急制动",
-        "一手长文"
-      ],
-      "report_path": "reports/2026-12-31-nadella-golden-age.md",
-      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-nadella-golden-age.md"
     },
     {
       "id": "2026-12-31-pathguided-workhorses",
@@ -67,6 +59,7 @@
       "source_url": "https://pathguided.com/reports/workhorses",
       "source_layer": "一手研究报告全文 + 一手 GitHub README 逐字核实",
       "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c675171a4b0dc350c4ca259ebf",
+      "asset_class": "reusable",
       "status": "VERIFIED_WITH_CORRECTION",
       "key_finding": "77.4%→97.6% 与 $0.62 vs $3.77 属实，但「反杀 Opus」是选择性表述：未同行评审预印本、私有 28 任务小样本、前四名路线全部落在 Opus 置信区间内，且 Opus 是未挂引导层的裸跑对照，另有 14/503 组引导反而把原本通过的代码改坏",
       "tags": [
@@ -75,6 +68,9 @@
         "Workhorses",
         "Agent-Gate",
         "评测"
+      ],
+      "repos": [
+        "https://github.com/PathGuided/modulator"
       ],
       "report_path": "reports/2026-12-31-pathguided-workhorses.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-pathguided-workhorses.md"
@@ -86,6 +82,7 @@
       "source_url": "https://www.toutiao.com/article/7725006141985423922/",
       "source_layer": "一手文章全文 + 三个一手 GitHub 源逐字核实",
       "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c62a653b4a0c2a5b398aa87add",
+      "asset_class": "reusable",
       "status": "VERIFIED_WITH_CORRECTION",
       "key_finding": "文中「单段10秒硬上限」已过时；Muse Video 2 单条最长30秒，须在提示词写明时长，否则默认10秒并压缩节拍",
       "tags": [
@@ -94,6 +91,12 @@
         "Muse-Video",
         "Remotion",
         "去AI味"
+      ],
+      "repos": [
+        "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
+        "https://github.com/masonmosen/muse-video-prompt-skill",
+        "https://github.com/masonmosen/muse-video-prompt-skill.git",
+        "https://github.com/remotion-dev/skills"
       ],
       "report_path": "reports/2026-12-31-toutiao-muse-video.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-toutiao-muse-video.md"
