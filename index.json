@@ -100,6 +100,40 @@
       ],
       "report_path": "reports/2026-12-31-toutiao-muse-video.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-toutiao-muse-video.md"
+    },
+    {
+      "id": "2026-12-31-twelve-open-repos",
+      "title": "把这12个开源仓库串起来，一个人就能拍出电影级短片",
+      "date": "2026-12-31",
+      "source_url": "https://mp.weixin.qq.com/s?__biz=Mzg5OTY4NjA2OQ==&mid=2247489557&idx=1&sn=ab29a43cc97c31e2256a715454bef19e",
+      "source_layer": "一手文章全文 + GitHub API 对 12 个仓库逐一实时核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c7c97bc4938dea8abba0b67bc0",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "12 个仓库均真实存在、星标合计 210976 与文章单项自洽（GitHub API 实时核验 10 个合计 210270 + 2 个为星标浮动，且协议以实测为准：blender-mcp/BlenderGIS/camera_shakify=GPL-3.0、freemocap=AGPL-3.0、Infinigen=BSD-3-Clause、HyperFrames=Apache-2.0）；但「一个人就能拍出电影级短片」省略了硬件门槛——MoGe/SAM 3D Objects/FreeMoCap/MMAudio 须大显存独立显卡或云端 GPU，本机 4GB RAM 无 GPU 只能走文章自荐的四件套精简编组且渲染外包",
+      "tags": [
+        "开源影视",
+        "Blender",
+        "HyperFrames",
+        "GitHub核实",
+        "硬件边界"
+      ],
+      "repos": [
+        "https://github.com/EatTheFuture/camera_shakify",
+        "https://github.com/PixarAnimationStudios/OpenUSD",
+        "https://github.com/ahujasid/blender-mcp",
+        "https://github.com/domlysz/BlenderGIS",
+        "https://github.com/facebookresearch/sam-3d-objects",
+        "https://github.com/freemocap/freemocap",
+        "https://github.com/gregzaal/Gaffer",
+        "https://github.com/heygen-com/hyperframes",
+        "https://github.com/hkchengrex/MMAudio",
+        "https://github.com/makehumancommunity/mpfb2",
+        "https://github.com/microsoft/MoGe",
+        "https://github.com/princeton-vl/Infinigen"
+      ],
+      "report_path": "reports/2026-12-31-twelve-open-repos.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-twelve-open-repos.md"
     }
   ]
 }
