@@ -18,7 +18,7 @@
 
 ## 2. 已核实锚点（起头可直接用，勿重复核）
 
-`index.json` **24 份**（2026-12-31 全量核实后）均为**一手全文逐字核实**，各机器可直接 `raw` 读取，不必重抓。原始 5 份 + 本轮 A 类 7 簇 19 份新增：
+`index.json` **26 份**（2027-01-01 跨窗口复测后）均为**一手全文逐字核实**，各机器可直接 `raw` 读取，不必重抓。原始 5 份 + A 类 7 簇 19 份 + 复测补漏 2 份：
 
 **原始 5 份**
 - `toutiao-muse-video`：Muse Video 2 单条最长 30 秒（卡片「10 秒硬上限」已过时），须在提示词写明时长
@@ -36,7 +36,11 @@
 - 簇6 其它项目：`localai`（无 GPU 仅小模型）、`neo-omni`（须 BF16 CUDA GPU，NOASSERTION）
 - 簇7 知识库/情报：`horizon`（LLM/Apify 有成本，部署勿加看门狗）
 
-B/C 类 57 张正文 0 个 GitHub 项目链接，按 reusable 硬判据留本机 `info/` 不上传；逐篇覆盖与排除理由见 `inbox/history_triage.md`。
+**复测补漏 2 份（2027-01-01 跨窗口复测）**
+- `deerflow`：bytedance/deer-flow，MIT 88,177 星，LangGraph+LangChain super agent harness（非卡片称「超级 AI 员工系统」）；需 Python 3.12+/Node 22+/Docker
+- `muse-seven-skills`：给 Muse 的 7 个开源外挂（Agent-Reach 131722★ MIT / muse-xkit 902★ MIT / lieflat 11780★ NOASSERTION / baoyu-skills 28877★ MIT / muse-video-prompt 1309★ MIT / remotion-dev/skills 10699★ NOASSERTION / muse-active-learning 908★ MIT）
+
+B/C 类 57 张经复测阶段2 全文核查：2 张带 GitHub 项目已补核入库（deerflow、muse-seven-skills），1 张内容型仓库（ai-money-maker-handbook）留本机 `info/`，其余 54 张无项目链接留本机不上传；逐篇处置见 `flow.json`（129 张机器可读 PRISMA 账本）与 `inbox/history_triage.md`。
 
 ## 3. 120 张历史卡片的纲举目张（阶段1 摘要初筛，仅分类排序，不判定）
 
