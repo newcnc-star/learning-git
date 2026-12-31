@@ -17,6 +17,7 @@
 - 单份报告：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/<id>.md`
 - GitHub API：`https://api.github.com/repos/newcnc-star/learning-git/contents/reports`
 - 已连接同一账号的 GitHub MCP / Agent：`get_file_contents(owner="newcnc-star", repo="learning-git", path="index.json")`
+- **独立验证派工单（要做能力内化的跨机器/跨模型验证就读）**：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/INDEPENDENT_VERIFY.md`
 
 ## 目录约定
 - `staging/*.md`：草稿区，核实后先落这里，**不进 main、不推送**
