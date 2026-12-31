@@ -33,13 +33,16 @@
    （若需 GitHub Actions 在 push 时自动重建，需给推送凭证补 `workflow` scope 后添加 `.github/workflows/rebuild-index.yml`，脚本已备好于本地工作区，本账号当前 PAT 无该 scope。）
 4. 严禁编造来源 URL、哈希或实测结果；未核实的写 `UNVERIFIED` 并说明缺口。
 
-## 标准链路（对齐 Anthropic multi-agent / Manus context engineering）
-1. 入口：飞书群消息卡片 / 任意来源 → 抽取轻量引用写进报告 `origin` 字段（`feishu://<chat_id>/<message_id>`）
-2. 核实：抓一手全文逐字读透，源清单 + 块库 + 版本表 + 分析卡 + 三态结论
-3. 落盘：报告写入 `reports/`，成果持久化在仓库，只回传轻量引用（不靠对话硬传长内容）
-4. 闸门：`python3 verify.py` 机器拦截缺字段/缺一手源/缺三态/index 不同步的负例
-5. 索引：`python3 rebuild_index.py`，连同报告与 `index.json` 一起提交
-6. 消费：其他机器 Agent 读 `index.json` 即得全部报告与一句话结论
+## 固化工作流：飞书丢一篇 → 自动核实入库过闸（详见 WORKFLOW.md）
+一次性触发，**无常驻监听、无看门狗**。四步固定顺序：
+
+```bash
+python3 pipeline/feishu_pull.py                 # 1. 拉飞书新卡片，按 origin 去重 → inbox/pending.json
+# 2. Agent 逐字读透一手源，按五件套写 reports/<date>-<slug>.md（带 origin 字段）
+python3 pipeline/ship.py reports/<date>-<slug>.md  # 3. 过闸→重建索引→提交→推送→raw 验收
+# 4. 其他机器读 index.json
+```
+`pipeline/` 只做机械部分（拉取/去重/闸门/索引/推送），逐字核实由 Agent 完成（LLM 判断不可脚本替代）。
 
 ## 失败留痕（不删证据）
 - 新建仓库 / 推 workflow 文件：PAT 与 GitHub 集成无 `workflow` scope（403），改用脚本触发
