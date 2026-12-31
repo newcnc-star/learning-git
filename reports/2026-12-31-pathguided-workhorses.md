@@ -5,6 +5,7 @@ date: 2026-12-31
 source_url: https://pathguided.com/reports/workhorses
 source_layer: 一手研究报告全文 + 一手 GitHub README 逐字核实
 origin: feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c675171a4b0dc350c4ca259ebf
+asset_class: reusable
 status: VERIFIED_WITH_CORRECTION
 key_finding: 77.4%→97.6% 与 $0.62 vs $3.77 属实，但「反杀 Opus」是选择性表述：未同行评审预印本、私有 28 任务小样本、前四名路线全部落在 Opus 置信区间内，且 Opus 是未挂引导层的裸跑对照，另有 14/503 组引导反而把原本通过的代码改坏
 tags: [PathGuided, Modulator, Workhorses, Agent-Gate, 评测]
