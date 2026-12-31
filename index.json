@@ -245,6 +245,30 @@
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-lightrag.md"
     },
     {
+      "id": "2026-12-31-localai",
+      "title": "LocalAI 无显卡也能本地跑多模态 AI 的开源引擎",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/mudler/LocalAI",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 实时元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77ef04e4a0dd87070ded6eae4",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "mudler/LocalAI 51249 星、MIT、2023-03 创建且持续推送、统一入口跑文本/视觉/语音/图像/视频、OpenAI+Anthropic 兼容 API、80+ 后端、无 GPU 可跑属实；但卡片「没显卡也能跑」有隐含代价——① CPU 跑仅适合小模型（README 示例 Gemma 4 e2b Q4 约 4.3GB），大模型在 CPU 上极慢，主力机 3060 12G / 工作机 A 3060 6G / B 4060 8G 应走 GPU 镜像提速；② 每个后端按模型按需拉取独立镜像，首次下载与磁盘占用不小；③ Windows 桌面版为 experimental；④ 是自建本地推理引擎（须自己管模型/后端/算力），与团队「本机重算力外包云端」铁律不冲突但须按机器档位分工",
+      "tags": [
+        "本地推理",
+        "LocalAI",
+        "无GPU",
+        "OpenAI兼容",
+        "多模态",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/mudler/LocalAI"
+      ],
+      "report_path": "reports/2026-12-31-localai.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-localai.md"
+    },
+    {
       "id": "2026-12-31-loyal-6gb",
       "title": "Loyal 6GB：53.8GB 三值化压到 6.16GB，六项助手基准反超满血 Qwen3.8-27B",
       "date": "2026-12-31",
@@ -291,6 +315,30 @@
       ],
       "report_path": "reports/2026-12-31-muse-glimmer-1-5.md",
       "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-muse-glimmer-1-5.md"
+    },
+    {
+      "id": "2026-12-31-neo-omni",
+      "title": "NEO-Omni 2B 单主干原生全模态（音频/图像/视频/文字）模型",
+      "date": "2026-12-31",
+      "source_url": "https://github.com/BeierLab/NEO-Omni",
+      "source_layer": "一手 README 全文逐字读透 + GitHub API 元数据核验",
+      "origin": "feishu://oc_751e8b3cda8845eb6b4d948f110975f6/om_x100b7c77e77b30a4de2e44cb23462af",
+      "asset_class": "reusable",
+      "status": "VERIFIED_WITH_CORRECTION",
+      "key_finding": "BeierLab/NEO-Omni（USTC+商汤+NTU）确于 Hugging Face 上架 2B/9B 两档，单 encoder-free 主干理解音频/图像/视频/文字、共享时间线对齐声音与视频帧、2B 在 10 项基准赢 8 项属实；但卡片隐去三条硬边界——①「下载包才 X GB」被截断且 README 未给下载体积，标 UNVERIFIED；② 推理硬要求 Python 3.12 + 支持 BF16 的 CUDA GPU（视频还需 FFmpeg 6+），即必须独显 CUDA，CPU/无 GPU 跑不了，本机 4GB 编排节点不满足，主力机 3060 12G（Ampere 支持 BF16）可评估 2B；③ 仓库协议为 NOASSERTION（README 未声明开源许可），权重在 Hugging Face 须另核许可，不能当 MIT/Apache 用；④ 9B 全面领先、2B 仅赢 8/10，「五种模态」实为音频+图像+视频+文字，环境音归在音频",
+      "tags": [
+        "全模态",
+        "NEO-Omni",
+        "多模态模型",
+        "BF16",
+        "CUDA",
+        "GitHub核实"
+      ],
+      "repos": [
+        "https://github.com/BeierLab/NEO-Omni"
+      ],
+      "report_path": "reports/2026-12-31-neo-omni.md",
+      "raw_url": "https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/2026-12-31-neo-omni.md"
     },
     {
       "id": "2026-12-31-neutrino-2",
