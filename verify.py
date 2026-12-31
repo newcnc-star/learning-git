@@ -58,6 +58,16 @@ def check_report(p):
         errs.append("no GitHub project repo link in body (reusable asset must point to concrete project(s))")
     if "源清单" not in body and "源" not in body:
         errs.append("no source-list section")
+    # PRISMA 2020 item 8 / 16a: title/abstract screening is NOT eligibility.
+    # Every included report must be backed by verbatim full-text excerpts in a 块库;
+    # a report synthesized from card/abstract summaries must be blocked (fail-closed).
+    if "块库" not in body:
+        errs.append("no 块库 (verbatim full-text excerpt store) — abstract/summary is not eligibility (PRISMA 2020 item 8)")
+    verbatim = len(re.findall(r"原文", body))
+    if verbatim < 2:
+        errs.append("fewer than 2 verbatim full-text excerpts (found %d) — must read first-hand full text verbatim, not card/abstract summary" % verbatim)
+    if not re.search(r"一手|逐字|全文", fm.get("source_layer", "")):
+        errs.append("source_layer must declare first-hand full-text verification (一手/逐字/全文)")
     states = [s for s in TRI_STATES if s in body]
     if len(states) < 2:
         errs.append("fewer than 2 three-state conclusions (KNOWN/ADAPTED/SELF-DESIGNED/UNVERIFIED)")
