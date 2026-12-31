@@ -7,6 +7,7 @@ negative cases, not rely on a human checklist.
 
 Usage: python3 verify.py            # verify all reports + index.json
        python3 verify.py <file.md>  # verify a single candidate report
+       python3 verify.py --staging  # verify staging drafts only (no index check)
 Exit 0 = all pass, exit 1 = gate blocked (lists reasons).
 """
 import json
@@ -89,8 +90,15 @@ def check_index():
 
 def main():
     errs = []
-    if len(sys.argv) > 1:
-        target = pathlib.Path(sys.argv[1])
+    args = sys.argv[1:]
+    if args == ["--staging"]:
+        files = sorted(p for p in (ROOT / "staging").glob("*.md") if p.name != "review.md")
+        errs += ["gate: no staging drafts found"] if not files else []
+    elif len(args) > 1:
+        target = pathlib.Path(args[0])
+        files = [target] if target.is_file() else list(target.glob("*.md"))
+    elif len(args) == 1:
+        target = pathlib.Path(args[0])
         files = [target] if target.is_file() else list(target.glob("*.md"))
     else:
         files = sorted((ROOT / "reports").glob("*.md"))
