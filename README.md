@@ -2,6 +2,12 @@
 
 跨机器 Agent 成果交接库。目标：任何一台机器上的 Agent，只要能访问 GitHub，就能读到同一份一手核实报告与机器可读结论，并可按约定回写，形成自动化闭环，不依赖某一台机器的对话上下文。
 
+## 入库范围（硬判据，机器闸门强制）
+**只收「其他 Agent 可直接复用的技术资产」**：带 GitHub 仓库链接 / 具体项目的工具、应用、Agent Skills、工作流、本地大模型部署方案等。
+- 资讯、观点、长文、新闻、纯学习帖：**不上传 GitHub**，核实后只存本机 `../info/` 自己看。
+- `verify.py` 强制：每份报告必须 `asset_class: reusable` 且正文含 ≥1 个 `https://github.com/<owner>/<repo>` 项目链接，否则 exit 1 拦住（资讯帖无法混入）。
+- `index.json` 每条附 `repos` 数组，方便其他机器 Agent 直接取用项目地址。
+
 ## 消费方式（任选其一）
 - 机器可读总索引：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/index.json`
 - 单份报告：`https://raw.githubusercontent.com/newcnc-star/learning-git/main/reports/<id>.md`
@@ -14,7 +20,7 @@
 - `reports/*.md`：已人工确认入库的正式报告，必须带 YAML frontmatter（见下）
 - `index.json`：由 `rebuild_index.py` 从 frontmatter 自动生成，勿手改
 - `rebuild_index.py`：新增/修改报告后运行 `python3 rebuild_index.py`，连同报告一起提交即可
-- `verify.py`：机器闸门（code-based grader）。检查 frontmatter 必填字段、一手源 URL、三态结论、index 与 reports 同步；支持 `--staging` 校验草稿；任一不过 exit 1
+- `verify.py`：机器闸门（code-based grader）。检查 frontmatter 必填字段（含 `asset_class: reusable`）、一手源 URL、GitHub 项目链接、三态结论、index 与 reports 同步；支持 `--staging` 校验草稿；任一不过 exit 1
 - `pipeline/review.py` / `pipeline/approve.py`：人工闸门（required review）与确认入库
 
 ## 新增报告协议（给其他机器的 Agent，两层闸门）
@@ -26,12 +32,14 @@
    date: <YYYY-MM-DD>
    source_url: <一手源URL>
    source_layer: <来源层>
+   origin: <入口轻量引用，如 feishu://chat_id/message_id>
+   asset_class: reusable
    status: <VERIFIED / VERIFIED_WITH_CORRECTION / UNVERIFIED>
    key_finding: <一句话结论>
    tags: [tag1, tag2]
    ---
    ```
-2. 正文至少含：源清单（URL+日期+来源层）、块库（一手原文+位置）、版本表、分析卡（真问题/机制/边界/事实vs观点/反例/置信度）、三态结论（KNOWN/ADAPTED/SELF-DESIGNED/UNVERIFIED）。
+2. 正文至少含：源清单（URL+日期+来源层）、块库（一手原文+位置）、版本表、分析卡（真问题/机制/边界/事实vs观点/反例/置信度）、三态结论（KNOWN/ADAPTED/SELF-DESIGNED/UNVERIFIED）、**≥1 个 `https://github.com/<owner>/<repo>` 项目链接**（可复用资产的硬指标）。资讯/观点帖不走本流程，核实后只放本机 `../info/`。
 3. 机器闸门：`python3 verify.py --staging` 全量批过（fail-closed）；`python3 pipeline/review.py` 生成 `staging/review.md` 一页待审清单。
 4. 人工闸门：负责人过目 `review.md`，逐条把 `[ ]` 改 `[x]`（Approve）。未勾选绝不入库，可逐条过也可批量过。
 5. 确认入库：`python3 pipeline/approve.py` —— 只把 `[x]` 草稿移入 `reports/`，归档 `review.md` 留痕，重建索引，全库过闸，提交推送并 raw 验收。其他机器下一次读 `index.json` 即得最新成果。
