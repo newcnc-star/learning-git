@@ -30,7 +30,7 @@
 
 ## 失败留痕（不删证据）
 - GitHub Actions 自动触发：PAT 与 GitHub 集成无 `workflow` scope（403），降级为一次性脚本触发；workflow 模板备份于工作区 `rebuild-index.yml.backup`
-- 本机 git 走代理偶发 502 / TLS -110：push 带 3 次重试；若持续失败改用 GitHub MCP `push_files` 直接推文件绕开代理
+- 本机 git 走代理偶发 502 / TLS -110：push 带 3 次重试；若持续失败改用 GitHub Contents API 直推文件（`api.github.com` 恒定 200，从 `~/.git-credentials` 读 PAT，逐文件 PUT `contents/<path>` 带 sha），绕开 git 通道与代理。2026-12-31 批量入库实测：git 通道全程 TLS -110 / CONNECT 502，Contents API 4 文件全部 201/200 成功，API 读回 index 与本地完全一致；raw 对个别文件偶发超时，验收用 API 读回兜底
 - Agent Mail：未开通（`not_bound`），邮箱通道待开通
 
 ## 端到端实测记录（2026-12-31）
